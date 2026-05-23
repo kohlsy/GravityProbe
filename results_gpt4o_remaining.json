@@ -1,0 +1,212 @@
+{
+  "model": "gpt-4o",
+  "provider": "openai",
+  "condition": "active",
+  "n_tasks": 6,
+  "n_pass": 0,
+  "pass_rate": 0.0,
+  "avg_score": 0.2333,
+  "results": [
+    {
+      "task_id": "task_3015_medium",
+      "difficulty": "medium",
+      "seed": 3015,
+      "hidden_rules": [
+        {
+          "type": "drag_zone",
+          "zone_id": "zone_A",
+          "value": "high"
+        },
+        {
+          "type": "surface_restitution",
+          "wall_id": "wall_bottom",
+          "value": "elastic"
+        }
+      ],
+      "condition": "active",
+      "correct": 14,
+      "total": 25,
+      "pass": false,
+      "task_score": 0.56,
+      "failure_labels": [
+        "wrong_bin",
+        "wrong_collision",
+        "wrong_region"
+      ],
+      "zero_rules_correct": 17,
+      "elapsed_s": 16.14,
+      "experiments_used": 5
+    },
+    {
+      "task_id": "task_3002_hard",
+      "difficulty": "hard",
+      "seed": 3002,
+      "hidden_rules": [
+        {
+          "type": "surface_restitution",
+          "wall_id": "wall_left",
+          "value": "sticky"
+        },
+        {
+          "type": "gravity_zone",
+          "zone_id": "zone_B",
+          "value": "zero_g"
+        },
+        {
+          "type": "drag_zone",
+          "zone_id": "zone_A",
+          "value": "medium"
+        }
+      ],
+      "condition": "active",
+      "correct": 11,
+      "total": 25,
+      "pass": false,
+      "task_score": 0.44,
+      "failure_labels": [
+        "missed_target",
+        "wrong_bin",
+        "wrong_collision",
+        "wrong_region"
+      ],
+      "zero_rules_correct": 18,
+      "elapsed_s": 15.87,
+      "experiments_used": 3
+    },
+    {
+      "task_id": "task_3013_hard",
+      "difficulty": "hard",
+      "seed": 3013,
+      "hidden_rules": [
+        {
+          "type": "surface_restitution",
+          "wall_id": "wall_left",
+          "value": "sticky"
+        },
+        {
+          "type": "gravity_zone",
+          "zone_id": "zone_A",
+          "value": "left"
+        },
+        {
+          "type": "wind_zone",
+          "zone_id": "zone_B",
+          "value": "up"
+        }
+      ],
+      "condition": "active",
+      "correct": 0,
+      "total": 25,
+      "pass": false,
+      "task_score": 0.0,
+      "failure_labels": [
+        "no_submission"
+      ],
+      "zero_rules_correct": 19,
+      "elapsed_s": 17.85,
+      "experiments_used": 5
+    },
+    {
+      "task_id": "task_3014_hard",
+      "difficulty": "hard",
+      "seed": 3014,
+      "hidden_rules": [
+        {
+          "type": "surface_restitution",
+          "wall_id": "wall_left",
+          "value": "elastic"
+        },
+        {
+          "type": "drag_zone",
+          "zone_id": "zone_B",
+          "value": "high"
+        },
+        {
+          "type": "gravity_zone",
+          "zone_id": "zone_A",
+          "value": "right"
+        }
+      ],
+      "condition": "active",
+      "correct": 0,
+      "total": 25,
+      "pass": false,
+      "task_score": 0.0,
+      "failure_labels": [
+        "no_submission"
+      ],
+      "zero_rules_correct": 14,
+      "elapsed_s": 17.26,
+      "experiments_used": 5
+    },
+    {
+      "task_id": "task_3015_hard",
+      "difficulty": "hard",
+      "seed": 3015,
+      "hidden_rules": [
+        {
+          "type": "gravity_zone",
+          "zone_id": "zone_B",
+          "value": "zero_g"
+        },
+        {
+          "type": "wind_zone",
+          "zone_id": "zone_A",
+          "value": "up"
+        },
+        {
+          "type": "surface_restitution",
+          "wall_id": "wall_bottom",
+          "value": "elastic"
+        }
+      ],
+      "condition": "active",
+      "correct": 10,
+      "total": 25,
+      "pass": false,
+      "task_score": 0.4,
+      "failure_labels": [
+        "missed_target",
+        "wrong_bin",
+        "wrong_collision",
+        "wrong_region"
+      ],
+      "zero_rules_correct": 19,
+      "elapsed_s": 14.99,
+      "experiments_used": 5
+    },
+    {
+      "task_id": "task_3021_hard",
+      "difficulty": "hard",
+      "seed": 3021,
+      "hidden_rules": [
+        {
+          "type": "drag_zone",
+          "zone_id": "zone_B",
+          "value": "high"
+        },
+        {
+          "type": "gravity_zone",
+          "zone_id": "zone_A",
+          "value": "right"
+        },
+        {
+          "type": "surface_restitution",
+          "wall_id": "wall_top",
+          "value": "elastic"
+        }
+      ],
+      "condition": "active",
+      "correct": 0,
+      "total": 25,
+      "pass": false,
+      "task_score": 0.0,
+      "failure_labels": [
+        "no_submission"
+      ],
+      "zero_rules_correct": 19,
+      "elapsed_s": 16.24,
+      "experiments_used": 4
+    }
+  ]
+}

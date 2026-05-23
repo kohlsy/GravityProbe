@@ -1,0 +1,2977 @@
+{
+  "model": "gpt-4o",
+  "condition": "random_experiments",
+  "suite": "suite_v4.json",
+  "summary": {
+    "n": 15,
+    "avg_field_accuracy": 0.3167,
+    "per_difficulty": {
+      "easy": 0.38,
+      "medium": 0.29,
+      "hard": 0.28
+    },
+    "per_field": {
+      "landing_bin": 0.1733,
+      "first_collision": 0.1733,
+      "target_hit": 0.6133,
+      "final_region": 0.3067
+    },
+    "avg_experiments_used": 0.0,
+    "valid_submissions": 15
+  },
+  "results": [
+    {
+      "task_id": "task_1001_easy",
+      "difficulty": "easy",
+      "seed": 1001,
+      "hidden_rules": [
+        {
+          "type": "gravity_zone",
+          "zone_id": "zone_A",
+          "value": "reversed"
+        }
+      ],
+      "condition": "random_experiments",
+      "correct": 10,
+      "total": 20,
+      "field_accuracy": 0.5,
+      "failure_labels": [
+        "missed_target",
+        "wrong_bin",
+        "wrong_collision",
+        "wrong_region"
+      ],
+      "zero_rules_correct": 9,
+      "zero_rules_accuracy": 0.45,
+      "vs_zero_rules": 0.05,
+      "elapsed_s": 8.68,
+      "experiments_used": 0,
+      "submitted_predictions": {
+        "scenario_0": {
+          "landing_bin": "bin_center",
+          "first_collision": "wall_bottom",
+          "target_hit": false,
+          "final_region": "zone_A"
+        },
+        "scenario_1": {
+          "landing_bin": null,
+          "first_collision": "wall_left",
+          "target_hit": false,
+          "final_region": "open"
+        },
+        "scenario_2": {
+          "landing_bin": null,
+          "first_collision": "wall_left",
+          "target_hit": false,
+          "final_region": "zone_A"
+        },
+        "scenario_3": {
+          "landing_bin": "bin_right",
+          "first_collision": "wall_right",
+          "target_hit": true,
+          "final_region": "open"
+        },
+        "scenario_4": {
+          "landing_bin": "bin_center",
+          "first_collision": "wall_bottom",
+          "target_hit": false,
+          "final_region": "zone_B"
+        }
+      },
+      "per_field_correct": {
+        "landing_bin": 3,
+        "first_collision": 3,
+        "target_hit": 2,
+        "final_region": 2
+      },
+      "per_scenario": {
+        "scenario_0": {
+          "correct": 0,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_center",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_bottom",
+              "match": false
+            },
+            "target_hit": {
+              "gold": true,
+              "pred": false,
+              "match": false
+            },
+            "final_region": {
+              "gold": "open",
+              "pred": "zone_A",
+              "match": false
+            }
+          }
+        },
+        "scenario_1": {
+          "correct": 3,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "first_collision": {
+              "gold": "wall_left",
+              "pred": "wall_left",
+              "match": true
+            },
+            "target_hit": {
+              "gold": true,
+              "pred": false,
+              "match": false
+            },
+            "final_region": {
+              "gold": "open",
+              "pred": "open",
+              "match": true
+            }
+          }
+        },
+        "scenario_2": {
+          "correct": 2,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "first_collision": {
+              "gold": "wall_left",
+              "pred": "wall_left",
+              "match": true
+            },
+            "target_hit": {
+              "gold": true,
+              "pred": false,
+              "match": false
+            },
+            "final_region": {
+              "gold": "open",
+              "pred": "zone_A",
+              "match": false
+            }
+          }
+        },
+        "scenario_3": {
+          "correct": 4,
+          "fields": {
+            "landing_bin": {
+              "gold": "bin_right",
+              "pred": "bin_right",
+              "match": true
+            },
+            "first_collision": {
+              "gold": "wall_right",
+              "pred": "wall_right",
+              "match": true
+            },
+            "target_hit": {
+              "gold": true,
+              "pred": true,
+              "match": true
+            },
+            "final_region": {
+              "gold": "open",
+              "pred": "open",
+              "match": true
+            }
+          }
+        },
+        "scenario_4": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_center",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_bottom",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "open",
+              "pred": "zone_B",
+              "match": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "task_id": "task_1009_easy",
+      "difficulty": "easy",
+      "seed": 1009,
+      "hidden_rules": [
+        {
+          "type": "drag_zone",
+          "zone_id": "zone_A",
+          "value": "high"
+        }
+      ],
+      "condition": "random_experiments",
+      "correct": 7,
+      "total": 20,
+      "field_accuracy": 0.35,
+      "failure_labels": [
+        "missed_target",
+        "wrong_bin",
+        "wrong_collision",
+        "wrong_region"
+      ],
+      "zero_rules_correct": 9,
+      "zero_rules_accuracy": 0.45,
+      "vs_zero_rules": -0.1,
+      "elapsed_s": 10.57,
+      "experiments_used": 0,
+      "submitted_predictions": {
+        "scenario_0": {
+          "landing_bin": "bin_left",
+          "first_collision": "wall_left",
+          "target_hit": false,
+          "final_region": "open"
+        },
+        "scenario_1": {
+          "landing_bin": "bin_center",
+          "first_collision": "wall_bottom",
+          "target_hit": true,
+          "final_region": "open"
+        },
+        "scenario_2": {
+          "landing_bin": "bin_center",
+          "first_collision": "wall_bottom",
+          "target_hit": true,
+          "final_region": "open"
+        },
+        "scenario_3": {
+          "landing_bin": "bin_right",
+          "first_collision": "wall_right",
+          "target_hit": false,
+          "final_region": "open"
+        },
+        "scenario_4": {
+          "landing_bin": "bin_right",
+          "first_collision": "wall_bottom",
+          "target_hit": false,
+          "final_region": "zone_A"
+        }
+      },
+      "per_field_correct": {
+        "landing_bin": 1,
+        "first_collision": 1,
+        "target_hit": 4,
+        "final_region": 1
+      },
+      "per_scenario": {
+        "scenario_0": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_left",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_left",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_A",
+              "pred": "open",
+              "match": false
+            }
+          }
+        },
+        "scenario_1": {
+          "correct": 0,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_center",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_bottom",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": true,
+              "match": false
+            },
+            "final_region": {
+              "gold": "zone_A",
+              "pred": "open",
+              "match": false
+            }
+          }
+        },
+        "scenario_2": {
+          "correct": 3,
+          "fields": {
+            "landing_bin": {
+              "gold": "bin_center",
+              "pred": "bin_center",
+              "match": true
+            },
+            "first_collision": {
+              "gold": "wall_bottom",
+              "pred": "wall_bottom",
+              "match": true
+            },
+            "target_hit": {
+              "gold": true,
+              "pred": true,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "open",
+              "match": false
+            }
+          }
+        },
+        "scenario_3": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_right",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_right",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_A",
+              "pred": "open",
+              "match": false
+            }
+          }
+        },
+        "scenario_4": {
+          "correct": 2,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_right",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_bottom",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_A",
+              "pred": "zone_A",
+              "match": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "task_id": "task_1022_easy",
+      "difficulty": "easy",
+      "seed": 1022,
+      "hidden_rules": [
+        {
+          "type": "drag_zone",
+          "zone_id": "zone_B",
+          "value": "high"
+        }
+      ],
+      "condition": "random_experiments",
+      "correct": 7,
+      "total": 20,
+      "field_accuracy": 0.35,
+      "failure_labels": [
+        "missed_target",
+        "wrong_bin",
+        "wrong_collision",
+        "wrong_region"
+      ],
+      "zero_rules_correct": 9,
+      "zero_rules_accuracy": 0.45,
+      "vs_zero_rules": -0.1,
+      "elapsed_s": 12.09,
+      "experiments_used": 0,
+      "submitted_predictions": {
+        "scenario_0": {
+          "landing_bin": "bin_left",
+          "first_collision": "wall_left",
+          "target_hit": false,
+          "final_region": "zone_A"
+        },
+        "scenario_1": {
+          "landing_bin": "bin_right",
+          "first_collision": "wall_right",
+          "target_hit": false,
+          "final_region": "zone_B"
+        },
+        "scenario_2": {
+          "landing_bin": null,
+          "first_collision": "wall_bottom",
+          "target_hit": false,
+          "final_region": "zone_B"
+        },
+        "scenario_3": {
+          "landing_bin": "bin_right",
+          "first_collision": "wall_right",
+          "target_hit": false,
+          "final_region": "zone_B"
+        },
+        "scenario_4": {
+          "landing_bin": "bin_right",
+          "first_collision": "wall_right",
+          "target_hit": true,
+          "final_region": "zone_B"
+        }
+      },
+      "per_field_correct": {
+        "landing_bin": 0,
+        "first_collision": 1,
+        "target_hit": 3,
+        "final_region": 3
+      },
+      "per_scenario": {
+        "scenario_0": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_left",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_left",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "zone_A",
+              "match": false
+            }
+          }
+        },
+        "scenario_1": {
+          "correct": 2,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_right",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_right",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "zone_B",
+              "match": true
+            }
+          }
+        },
+        "scenario_2": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": "bin_center",
+              "pred": null,
+              "match": false
+            },
+            "first_collision": {
+              "gold": "wall_bottom",
+              "pred": "wall_bottom",
+              "match": true
+            },
+            "target_hit": {
+              "gold": true,
+              "pred": false,
+              "match": false
+            },
+            "final_region": {
+              "gold": "open",
+              "pred": "zone_B",
+              "match": false
+            }
+          }
+        },
+        "scenario_3": {
+          "correct": 2,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_right",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_right",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "zone_B",
+              "match": true
+            }
+          }
+        },
+        "scenario_4": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_right",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_right",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": true,
+              "match": false
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "zone_B",
+              "match": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "task_id": "task_1033_easy",
+      "difficulty": "easy",
+      "seed": 1033,
+      "hidden_rules": [
+        {
+          "type": "drag_zone",
+          "zone_id": "zone_B",
+          "value": "high"
+        }
+      ],
+      "condition": "random_experiments",
+      "correct": 7,
+      "total": 20,
+      "field_accuracy": 0.35,
+      "failure_labels": [
+        "missed_target",
+        "wrong_bin",
+        "wrong_collision",
+        "wrong_region"
+      ],
+      "zero_rules_correct": 9,
+      "zero_rules_accuracy": 0.45,
+      "vs_zero_rules": -0.1,
+      "elapsed_s": 8.85,
+      "experiments_used": 0,
+      "submitted_predictions": {
+        "scenario_0": {
+          "landing_bin": "bin_right",
+          "first_collision": "wall_right",
+          "target_hit": false,
+          "final_region": "open"
+        },
+        "scenario_1": {
+          "landing_bin": "bin_right",
+          "first_collision": "wall_right",
+          "target_hit": false,
+          "final_region": "zone_B"
+        },
+        "scenario_2": {
+          "landing_bin": "bin_center",
+          "first_collision": "wall_right",
+          "target_hit": false,
+          "final_region": "open"
+        },
+        "scenario_3": {
+          "landing_bin": "bin_left",
+          "first_collision": "wall_left",
+          "target_hit": true,
+          "final_region": "zone_B"
+        },
+        "scenario_4": {
+          "landing_bin": "bin_left",
+          "first_collision": "wall_bottom",
+          "target_hit": true,
+          "final_region": "open"
+        }
+      },
+      "per_field_correct": {
+        "landing_bin": 0,
+        "first_collision": 1,
+        "target_hit": 4,
+        "final_region": 2
+      },
+      "per_scenario": {
+        "scenario_0": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_right",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_right",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "open",
+              "match": false
+            }
+          }
+        },
+        "scenario_1": {
+          "correct": 2,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_right",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_right",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "zone_B",
+              "match": true
+            }
+          }
+        },
+        "scenario_2": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_center",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_right",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "open",
+              "match": false
+            }
+          }
+        },
+        "scenario_3": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_left",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_left",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": true,
+              "match": false
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "zone_B",
+              "match": true
+            }
+          }
+        },
+        "scenario_4": {
+          "correct": 2,
+          "fields": {
+            "landing_bin": {
+              "gold": "bin_center",
+              "pred": "bin_left",
+              "match": false
+            },
+            "first_collision": {
+              "gold": "wall_bottom",
+              "pred": "wall_bottom",
+              "match": true
+            },
+            "target_hit": {
+              "gold": true,
+              "pred": true,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_A",
+              "pred": "open",
+              "match": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "task_id": "task_1039_easy",
+      "difficulty": "easy",
+      "seed": 1039,
+      "hidden_rules": [
+        {
+          "type": "drag_zone",
+          "zone_id": "zone_A",
+          "value": "medium"
+        }
+      ],
+      "condition": "random_experiments",
+      "correct": 7,
+      "total": 20,
+      "field_accuracy": 0.35,
+      "failure_labels": [
+        "wrong_bin",
+        "wrong_collision",
+        "wrong_region"
+      ],
+      "zero_rules_correct": 7,
+      "zero_rules_accuracy": 0.35,
+      "vs_zero_rules": 0.0,
+      "elapsed_s": 9.6,
+      "experiments_used": 0,
+      "submitted_predictions": {
+        "scenario_0": {
+          "landing_bin": "bin_center",
+          "first_collision": "wall_bottom",
+          "target_hit": false,
+          "final_region": "open"
+        },
+        "scenario_1": {
+          "landing_bin": "bin_left",
+          "first_collision": "wall_left",
+          "target_hit": false,
+          "final_region": "open"
+        },
+        "scenario_2": {
+          "landing_bin": null,
+          "first_collision": "wall_bottom",
+          "target_hit": true,
+          "final_region": "open"
+        },
+        "scenario_3": {
+          "landing_bin": "bin_center",
+          "first_collision": "wall_bottom",
+          "target_hit": false,
+          "final_region": "open"
+        },
+        "scenario_4": {
+          "landing_bin": "bin_left",
+          "first_collision": "wall_left",
+          "target_hit": false,
+          "final_region": "open"
+        }
+      },
+      "per_field_correct": {
+        "landing_bin": 0,
+        "first_collision": 1,
+        "target_hit": 5,
+        "final_region": 1
+      },
+      "per_scenario": {
+        "scenario_0": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_center",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_bottom",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_A",
+              "pred": "open",
+              "match": false
+            }
+          }
+        },
+        "scenario_1": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_left",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_left",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_A",
+              "pred": "open",
+              "match": false
+            }
+          }
+        },
+        "scenario_2": {
+          "correct": 3,
+          "fields": {
+            "landing_bin": {
+              "gold": "bin_center",
+              "pred": null,
+              "match": false
+            },
+            "first_collision": {
+              "gold": "wall_bottom",
+              "pred": "wall_bottom",
+              "match": true
+            },
+            "target_hit": {
+              "gold": true,
+              "pred": true,
+              "match": true
+            },
+            "final_region": {
+              "gold": "open",
+              "pred": "open",
+              "match": true
+            }
+          }
+        },
+        "scenario_3": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_center",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_bottom",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_A",
+              "pred": "open",
+              "match": false
+            }
+          }
+        },
+        "scenario_4": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_left",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_left",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_A",
+              "pred": "open",
+              "match": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "task_id": "task_1002_medium",
+      "difficulty": "medium",
+      "seed": 1002,
+      "hidden_rules": [
+        {
+          "type": "wind_zone",
+          "zone_id": "zone_A",
+          "value": "left"
+        },
+        {
+          "type": "surface_restitution",
+          "wall_id": "wall_top",
+          "value": "elastic"
+        }
+      ],
+      "condition": "random_experiments",
+      "correct": 5,
+      "total": 20,
+      "field_accuracy": 0.25,
+      "failure_labels": [
+        "missed_target",
+        "wrong_bin",
+        "wrong_collision",
+        "wrong_region"
+      ],
+      "zero_rules_correct": 9,
+      "zero_rules_accuracy": 0.45,
+      "vs_zero_rules": -0.2,
+      "elapsed_s": 11.48,
+      "experiments_used": 0,
+      "submitted_predictions": {
+        "scenario_0": {
+          "landing_bin": "bin_center",
+          "first_collision": "wall_bottom",
+          "target_hit": false,
+          "final_region": "zone_A"
+        },
+        "scenario_1": {
+          "landing_bin": "bin_left",
+          "first_collision": "wall_bottom",
+          "target_hit": false,
+          "final_region": "zone_A"
+        },
+        "scenario_2": {
+          "landing_bin": "bin_center",
+          "first_collision": "wall_bottom",
+          "target_hit": true,
+          "final_region": "zone_B"
+        },
+        "scenario_3": {
+          "landing_bin": "bin_right",
+          "first_collision": "wall_bottom",
+          "target_hit": true,
+          "final_region": "zone_B"
+        },
+        "scenario_4": {
+          "landing_bin": "bin_right",
+          "first_collision": "wall_right",
+          "target_hit": true,
+          "final_region": "open"
+        }
+      },
+      "per_field_correct": {
+        "landing_bin": 1,
+        "first_collision": 0,
+        "target_hit": 1,
+        "final_region": 3
+      },
+      "per_scenario": {
+        "scenario_0": {
+          "correct": 0,
+          "fields": {
+            "landing_bin": {
+              "gold": "bin_right",
+              "pred": "bin_center",
+              "match": false
+            },
+            "first_collision": {
+              "gold": "wall_left",
+              "pred": "wall_bottom",
+              "match": false
+            },
+            "target_hit": {
+              "gold": true,
+              "pred": false,
+              "match": false
+            },
+            "final_region": {
+              "gold": "open",
+              "pred": "zone_A",
+              "match": false
+            }
+          }
+        },
+        "scenario_1": {
+          "correct": 0,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_left",
+              "match": false
+            },
+            "first_collision": {
+              "gold": "wall_left",
+              "pred": "wall_bottom",
+              "match": false
+            },
+            "target_hit": {
+              "gold": true,
+              "pred": false,
+              "match": false
+            },
+            "final_region": {
+              "gold": "open",
+              "pred": "zone_A",
+              "match": false
+            }
+          }
+        },
+        "scenario_2": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_center",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_bottom",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": true,
+              "match": false
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "zone_B",
+              "match": true
+            }
+          }
+        },
+        "scenario_3": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_right",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_bottom",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": true,
+              "match": false
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "zone_B",
+              "match": true
+            }
+          }
+        },
+        "scenario_4": {
+          "correct": 3,
+          "fields": {
+            "landing_bin": {
+              "gold": "bin_right",
+              "pred": "bin_right",
+              "match": true
+            },
+            "first_collision": {
+              "gold": "wall_bottom",
+              "pred": "wall_right",
+              "match": false
+            },
+            "target_hit": {
+              "gold": true,
+              "pred": true,
+              "match": true
+            },
+            "final_region": {
+              "gold": "open",
+              "pred": "open",
+              "match": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "task_id": "task_1009_medium",
+      "difficulty": "medium",
+      "seed": 1009,
+      "hidden_rules": [
+        {
+          "type": "drag_zone",
+          "zone_id": "zone_B",
+          "value": "medium"
+        },
+        {
+          "type": "gravity_zone",
+          "zone_id": "zone_A",
+          "value": "left"
+        }
+      ],
+      "condition": "random_experiments",
+      "correct": 7,
+      "total": 20,
+      "field_accuracy": 0.35,
+      "failure_labels": [
+        "missed_target",
+        "wrong_bin",
+        "wrong_collision",
+        "wrong_region"
+      ],
+      "zero_rules_correct": 6,
+      "zero_rules_accuracy": 0.3,
+      "vs_zero_rules": 0.05,
+      "elapsed_s": 11.5,
+      "experiments_used": 0,
+      "submitted_predictions": {
+        "scenario_0": {
+          "landing_bin": null,
+          "first_collision": "wall_left",
+          "target_hit": false,
+          "final_region": "zone_B"
+        },
+        "scenario_1": {
+          "landing_bin": "bin_right",
+          "first_collision": "wall_right",
+          "target_hit": true,
+          "final_region": "open"
+        },
+        "scenario_2": {
+          "landing_bin": "bin_center",
+          "first_collision": "wall_bottom",
+          "target_hit": false,
+          "final_region": "open"
+        },
+        "scenario_3": {
+          "landing_bin": "bin_right",
+          "first_collision": "wall_right",
+          "target_hit": false,
+          "final_region": "open"
+        },
+        "scenario_4": {
+          "landing_bin": "bin_right",
+          "first_collision": "wall_bottom",
+          "target_hit": true,
+          "final_region": "open"
+        }
+      },
+      "per_field_correct": {
+        "landing_bin": 2,
+        "first_collision": 0,
+        "target_hit": 3,
+        "final_region": 2
+      },
+      "per_scenario": {
+        "scenario_0": {
+          "correct": 3,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_left",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "zone_B",
+              "match": true
+            }
+          }
+        },
+        "scenario_1": {
+          "correct": 0,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_right",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_right",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": true,
+              "match": false
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "open",
+              "match": false
+            }
+          }
+        },
+        "scenario_2": {
+          "correct": 2,
+          "fields": {
+            "landing_bin": {
+              "gold": "bin_center",
+              "pred": "bin_center",
+              "match": true
+            },
+            "first_collision": {
+              "gold": "wall_top",
+              "pred": "wall_bottom",
+              "match": false
+            },
+            "target_hit": {
+              "gold": true,
+              "pred": false,
+              "match": false
+            },
+            "final_region": {
+              "gold": "open",
+              "pred": "open",
+              "match": true
+            }
+          }
+        },
+        "scenario_3": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_right",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_right",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "open",
+              "match": false
+            }
+          }
+        },
+        "scenario_4": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_right",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_bottom",
+              "match": false
+            },
+            "target_hit": {
+              "gold": true,
+              "pred": true,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "open",
+              "match": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "task_id": "task_1011_medium",
+      "difficulty": "medium",
+      "seed": 1011,
+      "hidden_rules": [
+        {
+          "type": "surface_restitution",
+          "wall_id": "wall_left",
+          "value": "elastic"
+        },
+        {
+          "type": "drag_zone",
+          "zone_id": "zone_A",
+          "value": "high"
+        }
+      ],
+      "condition": "random_experiments",
+      "correct": 9,
+      "total": 20,
+      "field_accuracy": 0.45,
+      "failure_labels": [
+        "wrong_bin",
+        "wrong_collision",
+        "wrong_region"
+      ],
+      "zero_rules_correct": 9,
+      "zero_rules_accuracy": 0.45,
+      "vs_zero_rules": 0.0,
+      "elapsed_s": 15.59,
+      "experiments_used": 0,
+      "submitted_predictions": {
+        "scenario_0": {
+          "landing_bin": "bin_center",
+          "first_collision": "wall_bottom",
+          "target_hit": true,
+          "final_region": "zone_B"
+        },
+        "scenario_1": {
+          "landing_bin": "bin_left",
+          "first_collision": "wall_bottom",
+          "target_hit": false,
+          "final_region": "open"
+        },
+        "scenario_2": {
+          "landing_bin": "bin_left",
+          "first_collision": "wall_bottom",
+          "target_hit": false,
+          "final_region": "zone_A"
+        },
+        "scenario_3": {
+          "landing_bin": "bin_left",
+          "first_collision": "wall_left",
+          "target_hit": false,
+          "final_region": "zone_A"
+        },
+        "scenario_4": {
+          "landing_bin": "bin_right",
+          "first_collision": "wall_bottom",
+          "target_hit": false,
+          "final_region": "open"
+        }
+      },
+      "per_field_correct": {
+        "landing_bin": 1,
+        "first_collision": 1,
+        "target_hit": 5,
+        "final_region": 2
+      },
+      "per_scenario": {
+        "scenario_0": {
+          "correct": 3,
+          "fields": {
+            "landing_bin": {
+              "gold": "bin_center",
+              "pred": "bin_center",
+              "match": true
+            },
+            "first_collision": {
+              "gold": "wall_bottom",
+              "pred": "wall_bottom",
+              "match": true
+            },
+            "target_hit": {
+              "gold": true,
+              "pred": true,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_A",
+              "pred": "zone_B",
+              "match": false
+            }
+          }
+        },
+        "scenario_1": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_left",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_bottom",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_A",
+              "pred": "open",
+              "match": false
+            }
+          }
+        },
+        "scenario_2": {
+          "correct": 2,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_left",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_bottom",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_A",
+              "pred": "zone_A",
+              "match": true
+            }
+          }
+        },
+        "scenario_3": {
+          "correct": 2,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_left",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_left",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_A",
+              "pred": "zone_A",
+              "match": true
+            }
+          }
+        },
+        "scenario_4": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_right",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_bottom",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_A",
+              "pred": "open",
+              "match": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "task_id": "task_1016_medium",
+      "difficulty": "medium",
+      "seed": 1016,
+      "hidden_rules": [
+        {
+          "type": "drag_zone",
+          "zone_id": "zone_B",
+          "value": "medium"
+        },
+        {
+          "type": "surface_restitution",
+          "wall_id": "wall_left",
+          "value": "elastic"
+        }
+      ],
+      "condition": "random_experiments",
+      "correct": 4,
+      "total": 20,
+      "field_accuracy": 0.2,
+      "failure_labels": [
+        "missed_target",
+        "wrong_bin",
+        "wrong_collision",
+        "wrong_region"
+      ],
+      "zero_rules_correct": 8,
+      "zero_rules_accuracy": 0.4,
+      "vs_zero_rules": -0.2,
+      "elapsed_s": 18.35,
+      "experiments_used": 0,
+      "submitted_predictions": {
+        "scenario_0": {
+          "landing_bin": "bin_center",
+          "first_collision": "wall_bottom",
+          "target_hit": false,
+          "final_region": "open"
+        },
+        "scenario_1": {
+          "landing_bin": "bin_center",
+          "first_collision": "wall_bottom",
+          "target_hit": false,
+          "final_region": "open"
+        },
+        "scenario_2": {
+          "landing_bin": "bin_right",
+          "first_collision": "wall_bottom",
+          "target_hit": true,
+          "final_region": "open"
+        },
+        "scenario_3": {
+          "landing_bin": "bin_left",
+          "first_collision": "wall_bottom",
+          "target_hit": false,
+          "final_region": "open"
+        },
+        "scenario_4": {
+          "landing_bin": "bin_right",
+          "first_collision": "wall_right",
+          "target_hit": true,
+          "final_region": "open"
+        }
+      },
+      "per_field_correct": {
+        "landing_bin": 1,
+        "first_collision": 0,
+        "target_hit": 2,
+        "final_region": 1
+      },
+      "per_scenario": {
+        "scenario_0": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_center",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_bottom",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "open",
+              "match": false
+            }
+          }
+        },
+        "scenario_1": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_center",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_bottom",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "open",
+              "match": false
+            }
+          }
+        },
+        "scenario_2": {
+          "correct": 0,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_right",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_bottom",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": true,
+              "match": false
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "open",
+              "match": false
+            }
+          }
+        },
+        "scenario_3": {
+          "correct": 2,
+          "fields": {
+            "landing_bin": {
+              "gold": "bin_left",
+              "pred": "bin_left",
+              "match": true
+            },
+            "first_collision": {
+              "gold": "wall_left",
+              "pred": "wall_bottom",
+              "match": false
+            },
+            "target_hit": {
+              "gold": true,
+              "pred": false,
+              "match": false
+            },
+            "final_region": {
+              "gold": "open",
+              "pred": "open",
+              "match": true
+            }
+          }
+        },
+        "scenario_4": {
+          "correct": 0,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_right",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_right",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": true,
+              "match": false
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "open",
+              "match": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "task_id": "task_1022_medium",
+      "difficulty": "medium",
+      "seed": 1022,
+      "hidden_rules": [
+        {
+          "type": "drag_zone",
+          "zone_id": "zone_B",
+          "value": "medium"
+        },
+        {
+          "type": "gravity_zone",
+          "zone_id": "zone_A",
+          "value": "reversed"
+        }
+      ],
+      "condition": "random_experiments",
+      "correct": 4,
+      "total": 20,
+      "field_accuracy": 0.2,
+      "failure_labels": [
+        "missed_target",
+        "wrong_bin",
+        "wrong_collision",
+        "wrong_region"
+      ],
+      "zero_rules_correct": 7,
+      "zero_rules_accuracy": 0.35,
+      "vs_zero_rules": -0.15,
+      "elapsed_s": 11.05,
+      "experiments_used": 0,
+      "submitted_predictions": {
+        "scenario_0": {
+          "landing_bin": "bin_left",
+          "first_collision": "wall_left",
+          "target_hit": false,
+          "final_region": "open"
+        },
+        "scenario_1": {
+          "landing_bin": "bin_right",
+          "first_collision": "wall_right",
+          "target_hit": false,
+          "final_region": "open"
+        },
+        "scenario_2": {
+          "landing_bin": "bin_left",
+          "first_collision": "wall_left",
+          "target_hit": false,
+          "final_region": "open"
+        },
+        "scenario_3": {
+          "landing_bin": "bin_right",
+          "first_collision": "wall_right",
+          "target_hit": true,
+          "final_region": "open"
+        },
+        "scenario_4": {
+          "landing_bin": "bin_center",
+          "first_collision": "wall_right",
+          "target_hit": true,
+          "final_region": "open"
+        }
+      },
+      "per_field_correct": {
+        "landing_bin": 0,
+        "first_collision": 2,
+        "target_hit": 2,
+        "final_region": 0
+      },
+      "per_scenario": {
+        "scenario_0": {
+          "correct": 2,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_left",
+              "match": false
+            },
+            "first_collision": {
+              "gold": "wall_left",
+              "pred": "wall_left",
+              "match": true
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "open",
+              "match": false
+            }
+          }
+        },
+        "scenario_1": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_right",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_right",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "open",
+              "match": false
+            }
+          }
+        },
+        "scenario_2": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_left",
+              "match": false
+            },
+            "first_collision": {
+              "gold": "wall_left",
+              "pred": "wall_left",
+              "match": true
+            },
+            "target_hit": {
+              "gold": true,
+              "pred": false,
+              "match": false
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "open",
+              "match": false
+            }
+          }
+        },
+        "scenario_3": {
+          "correct": 0,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_right",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_right",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": true,
+              "match": false
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "open",
+              "match": false
+            }
+          }
+        },
+        "scenario_4": {
+          "correct": 0,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_center",
+              "match": false
+            },
+            "first_collision": {
+              "gold": "wall_top",
+              "pred": "wall_right",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": true,
+              "match": false
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "open",
+              "match": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "task_id": "task_1001_hard",
+      "difficulty": "hard",
+      "seed": 1001,
+      "hidden_rules": [
+        {
+          "type": "drag_zone",
+          "zone_id": "zone_B",
+          "value": "medium"
+        },
+        {
+          "type": "surface_restitution",
+          "wall_id": "wall_bottom",
+          "value": "elastic"
+        },
+        {
+          "type": "gravity_zone",
+          "zone_id": "zone_A",
+          "value": "left"
+        }
+      ],
+      "condition": "random_experiments",
+      "correct": 5,
+      "total": 20,
+      "field_accuracy": 0.25,
+      "failure_labels": [
+        "missed_target",
+        "wrong_bin",
+        "wrong_collision",
+        "wrong_region"
+      ],
+      "zero_rules_correct": 7,
+      "zero_rules_accuracy": 0.35,
+      "vs_zero_rules": -0.1,
+      "elapsed_s": 9.78,
+      "experiments_used": 0,
+      "submitted_predictions": {
+        "scenario_0": {
+          "landing_bin": "bin_right",
+          "first_collision": "wall_top",
+          "target_hit": false,
+          "final_region": "zone_B"
+        },
+        "scenario_1": {
+          "landing_bin": "bin_right",
+          "first_collision": "wall_top",
+          "target_hit": false,
+          "final_region": "open"
+        },
+        "scenario_2": {
+          "landing_bin": "bin_left",
+          "first_collision": "wall_right",
+          "target_hit": false,
+          "final_region": "zone_A"
+        },
+        "scenario_3": {
+          "landing_bin": "bin_center",
+          "first_collision": "wall_bottom",
+          "target_hit": true,
+          "final_region": "open"
+        },
+        "scenario_4": {
+          "landing_bin": "bin_left",
+          "first_collision": "wall_bottom",
+          "target_hit": true,
+          "final_region": "open"
+        }
+      },
+      "per_field_correct": {
+        "landing_bin": 0,
+        "first_collision": 0,
+        "target_hit": 4,
+        "final_region": 1
+      },
+      "per_scenario": {
+        "scenario_0": {
+          "correct": 2,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_right",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_top",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "zone_B",
+              "match": true
+            }
+          }
+        },
+        "scenario_1": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_right",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_top",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "open",
+              "match": false
+            }
+          }
+        },
+        "scenario_2": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_left",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_right",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "zone_A",
+              "match": false
+            }
+          }
+        },
+        "scenario_3": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_center",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_bottom",
+              "match": false
+            },
+            "target_hit": {
+              "gold": true,
+              "pred": true,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "open",
+              "match": false
+            }
+          }
+        },
+        "scenario_4": {
+          "correct": 0,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_left",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_bottom",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": true,
+              "match": false
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "open",
+              "match": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "task_id": "task_1009_hard",
+      "difficulty": "hard",
+      "seed": 1009,
+      "hidden_rules": [
+        {
+          "type": "gravity_zone",
+          "zone_id": "zone_A",
+          "value": "zero_g"
+        },
+        {
+          "type": "drag_zone",
+          "zone_id": "zone_B",
+          "value": "medium"
+        },
+        {
+          "type": "surface_restitution",
+          "wall_id": "wall_right",
+          "value": "elastic"
+        }
+      ],
+      "condition": "random_experiments",
+      "correct": 5,
+      "total": 20,
+      "field_accuracy": 0.25,
+      "failure_labels": [
+        "missed_target",
+        "wrong_bin",
+        "wrong_collision",
+        "wrong_region"
+      ],
+      "zero_rules_correct": 7,
+      "zero_rules_accuracy": 0.35,
+      "vs_zero_rules": -0.1,
+      "elapsed_s": 21.8,
+      "experiments_used": 0,
+      "submitted_predictions": {
+        "scenario_0": {
+          "landing_bin": "bin_right",
+          "first_collision": "wall_bottom",
+          "target_hit": false,
+          "final_region": "open"
+        },
+        "scenario_1": {
+          "landing_bin": "bin_right",
+          "first_collision": "wall_bottom",
+          "target_hit": false,
+          "final_region": "open"
+        },
+        "scenario_2": {
+          "landing_bin": "bin_left",
+          "first_collision": "wall_left",
+          "target_hit": false,
+          "final_region": "open"
+        },
+        "scenario_3": {
+          "landing_bin": null,
+          "first_collision": "wall_top",
+          "target_hit": true,
+          "final_region": "zone_B"
+        },
+        "scenario_4": {
+          "landing_bin": "bin_right",
+          "first_collision": "wall_right",
+          "target_hit": false,
+          "final_region": "open"
+        }
+      },
+      "per_field_correct": {
+        "landing_bin": 1,
+        "first_collision": 1,
+        "target_hit": 2,
+        "final_region": 1
+      },
+      "per_scenario": {
+        "scenario_0": {
+          "correct": 0,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_right",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_bottom",
+              "match": false
+            },
+            "target_hit": {
+              "gold": true,
+              "pred": false,
+              "match": false
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "open",
+              "match": false
+            }
+          }
+        },
+        "scenario_1": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_right",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_bottom",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "open",
+              "match": false
+            }
+          }
+        },
+        "scenario_2": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_left",
+              "match": false
+            },
+            "first_collision": {
+              "gold": "wall_left",
+              "pred": "wall_left",
+              "match": true
+            },
+            "target_hit": {
+              "gold": true,
+              "pred": false,
+              "match": false
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "open",
+              "match": false
+            }
+          }
+        },
+        "scenario_3": {
+          "correct": 2,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_top",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": true,
+              "match": false
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "zone_B",
+              "match": true
+            }
+          }
+        },
+        "scenario_4": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_right",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_right",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "open",
+              "match": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "task_id": "task_1014_hard",
+      "difficulty": "hard",
+      "seed": 1014,
+      "hidden_rules": [
+        {
+          "type": "surface_restitution",
+          "wall_id": "wall_left",
+          "value": "elastic"
+        },
+        {
+          "type": "gravity_zone",
+          "zone_id": "zone_B",
+          "value": "left"
+        },
+        {
+          "type": "drag_zone",
+          "zone_id": "zone_A",
+          "value": "high"
+        }
+      ],
+      "condition": "random_experiments",
+      "correct": 5,
+      "total": 20,
+      "field_accuracy": 0.25,
+      "failure_labels": [
+        "missed_target",
+        "wrong_bin",
+        "wrong_collision",
+        "wrong_region"
+      ],
+      "zero_rules_correct": 9,
+      "zero_rules_accuracy": 0.45,
+      "vs_zero_rules": -0.2,
+      "elapsed_s": 11.59,
+      "experiments_used": 0,
+      "submitted_predictions": {
+        "scenario_0": {
+          "landing_bin": "bin_right",
+          "first_collision": "wall_bottom",
+          "target_hit": false,
+          "final_region": "open"
+        },
+        "scenario_1": {
+          "landing_bin": "bin_center",
+          "first_collision": "wall_bottom",
+          "target_hit": false,
+          "final_region": "open"
+        },
+        "scenario_2": {
+          "landing_bin": null,
+          "first_collision": "wall_bottom",
+          "target_hit": false,
+          "final_region": "zone_A"
+        },
+        "scenario_3": {
+          "landing_bin": "bin_right",
+          "first_collision": "wall_right",
+          "target_hit": true,
+          "final_region": "zone_B"
+        },
+        "scenario_4": {
+          "landing_bin": "bin_left",
+          "first_collision": "wall_bottom",
+          "target_hit": false,
+          "final_region": "open"
+        }
+      },
+      "per_field_correct": {
+        "landing_bin": 1,
+        "first_collision": 0,
+        "target_hit": 3,
+        "final_region": 1
+      },
+      "per_scenario": {
+        "scenario_0": {
+          "correct": 0,
+          "fields": {
+            "landing_bin": {
+              "gold": "bin_left",
+              "pred": "bin_right",
+              "match": false
+            },
+            "first_collision": {
+              "gold": "wall_left",
+              "pred": "wall_bottom",
+              "match": false
+            },
+            "target_hit": {
+              "gold": true,
+              "pred": false,
+              "match": false
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "open",
+              "match": false
+            }
+          }
+        },
+        "scenario_1": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_center",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_bottom",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_A",
+              "pred": "open",
+              "match": false
+            }
+          }
+        },
+        "scenario_2": {
+          "correct": 3,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_bottom",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_A",
+              "pred": "zone_A",
+              "match": true
+            }
+          }
+        },
+        "scenario_3": {
+          "correct": 0,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_right",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_right",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": true,
+              "match": false
+            },
+            "final_region": {
+              "gold": "zone_A",
+              "pred": "zone_B",
+              "match": false
+            }
+          }
+        },
+        "scenario_4": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_left",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_bottom",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_A",
+              "pred": "open",
+              "match": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "task_id": "task_1015_hard",
+      "difficulty": "hard",
+      "seed": 1015,
+      "hidden_rules": [
+        {
+          "type": "surface_restitution",
+          "wall_id": "wall_bottom",
+          "value": "elastic"
+        },
+        {
+          "type": "drag_zone",
+          "zone_id": "zone_B",
+          "value": "high"
+        },
+        {
+          "type": "gravity_zone",
+          "zone_id": "zone_A",
+          "value": "reversed"
+        }
+      ],
+      "condition": "random_experiments",
+      "correct": 6,
+      "total": 20,
+      "field_accuracy": 0.3,
+      "failure_labels": [
+        "missed_target",
+        "wrong_bin",
+        "wrong_collision",
+        "wrong_region"
+      ],
+      "zero_rules_correct": 9,
+      "zero_rules_accuracy": 0.45,
+      "vs_zero_rules": -0.15,
+      "elapsed_s": 7.73,
+      "experiments_used": 0,
+      "submitted_predictions": {
+        "scenario_0": {
+          "landing_bin": "bin_left",
+          "first_collision": null,
+          "target_hit": false,
+          "final_region": "open"
+        },
+        "scenario_1": {
+          "landing_bin": null,
+          "first_collision": "wall_left",
+          "target_hit": false,
+          "final_region": "open"
+        },
+        "scenario_2": {
+          "landing_bin": "bin_right",
+          "first_collision": "wall_right",
+          "target_hit": false,
+          "final_region": "open"
+        },
+        "scenario_3": {
+          "landing_bin": null,
+          "first_collision": null,
+          "target_hit": false,
+          "final_region": "zone_A"
+        },
+        "scenario_4": {
+          "landing_bin": "bin_center",
+          "first_collision": null,
+          "target_hit": false,
+          "final_region": "open"
+        }
+      },
+      "per_field_correct": {
+        "landing_bin": 1,
+        "first_collision": 1,
+        "target_hit": 4,
+        "final_region": 0
+      },
+      "per_scenario": {
+        "scenario_0": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_left",
+              "match": false
+            },
+            "first_collision": {
+              "gold": "wall_left",
+              "pred": null,
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_A",
+              "pred": "open",
+              "match": false
+            }
+          }
+        },
+        "scenario_1": {
+          "correct": 2,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_left",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "open",
+              "match": false
+            }
+          }
+        },
+        "scenario_2": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_right",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_right",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "open",
+              "match": false
+            }
+          }
+        },
+        "scenario_3": {
+          "correct": 0,
+          "fields": {
+            "landing_bin": {
+              "gold": "bin_center",
+              "pred": null,
+              "match": false
+            },
+            "first_collision": {
+              "gold": "wall_bottom",
+              "pred": null,
+              "match": false
+            },
+            "target_hit": {
+              "gold": true,
+              "pred": false,
+              "match": false
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "zone_A",
+              "match": false
+            }
+          }
+        },
+        "scenario_4": {
+          "correct": 2,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_center",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "open",
+              "match": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "task_id": "task_1019_hard",
+      "difficulty": "hard",
+      "seed": 1019,
+      "hidden_rules": [
+        {
+          "type": "gravity_zone",
+          "zone_id": "zone_A",
+          "value": "left"
+        },
+        {
+          "type": "surface_restitution",
+          "wall_id": "wall_bottom",
+          "value": "sticky"
+        },
+        {
+          "type": "drag_zone",
+          "zone_id": "zone_B",
+          "value": "high"
+        }
+      ],
+      "condition": "random_experiments",
+      "correct": 7,
+      "total": 20,
+      "field_accuracy": 0.35,
+      "failure_labels": [
+        "missed_target",
+        "wrong_bin",
+        "wrong_collision",
+        "wrong_region"
+      ],
+      "zero_rules_correct": 7,
+      "zero_rules_accuracy": 0.35,
+      "vs_zero_rules": 0.0,
+      "elapsed_s": 46.7,
+      "experiments_used": 0,
+      "submitted_predictions": {
+        "scenario_0": {
+          "landing_bin": "bin_center",
+          "first_collision": "wall_bottom",
+          "target_hit": true,
+          "final_region": "zone_B"
+        },
+        "scenario_1": {
+          "landing_bin": null,
+          "first_collision": "wall_left",
+          "target_hit": false,
+          "final_region": "open"
+        },
+        "scenario_2": {
+          "landing_bin": "bin_right",
+          "first_collision": "wall_bottom",
+          "target_hit": true,
+          "final_region": "zone_B"
+        },
+        "scenario_3": {
+          "landing_bin": "bin_center",
+          "first_collision": "wall_bottom",
+          "target_hit": false,
+          "final_region": "open"
+        },
+        "scenario_4": {
+          "landing_bin": "bin_center",
+          "first_collision": "wall_bottom",
+          "target_hit": false,
+          "final_region": "zone_B"
+        }
+      },
+      "per_field_correct": {
+        "landing_bin": 1,
+        "first_collision": 1,
+        "target_hit": 2,
+        "final_region": 3
+      },
+      "per_scenario": {
+        "scenario_0": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_center",
+              "match": false
+            },
+            "first_collision": {
+              "gold": "wall_top",
+              "pred": "wall_bottom",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": true,
+              "match": false
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "zone_B",
+              "match": true
+            }
+          }
+        },
+        "scenario_1": {
+          "correct": 2,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": null,
+              "match": true
+            },
+            "first_collision": {
+              "gold": "wall_left",
+              "pred": "wall_left",
+              "match": true
+            },
+            "target_hit": {
+              "gold": true,
+              "pred": false,
+              "match": false
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "open",
+              "match": false
+            }
+          }
+        },
+        "scenario_2": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_right",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_bottom",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": true,
+              "match": false
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "zone_B",
+              "match": true
+            }
+          }
+        },
+        "scenario_3": {
+          "correct": 1,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_center",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_bottom",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "open",
+              "match": false
+            }
+          }
+        },
+        "scenario_4": {
+          "correct": 2,
+          "fields": {
+            "landing_bin": {
+              "gold": null,
+              "pred": "bin_center",
+              "match": false
+            },
+            "first_collision": {
+              "gold": null,
+              "pred": "wall_bottom",
+              "match": false
+            },
+            "target_hit": {
+              "gold": false,
+              "pred": false,
+              "match": true
+            },
+            "final_region": {
+              "gold": "zone_B",
+              "pred": "zone_B",
+              "match": true
+            }
+          }
+        }
+      }
+    }
+  ]
+}

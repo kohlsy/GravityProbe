@@ -1,0 +1,7725 @@
+[
+  {
+    "task_id": "task_8003_easy",
+    "difficulty": "easy",
+    "seed": 8003,
+    "world": {
+      "world": {
+        "width": 600,
+        "height": 500,
+        "default_gravity": [
+          0.0,
+          -9.8
+        ],
+        "default_restitution": 0.7,
+        "timestep": 0.01,
+        "max_steps": 800
+      },
+      "object_types": {
+        "light": {
+          "mass": 1.0,
+          "radius": 8
+        },
+        "medium": {
+          "mass": 3.0,
+          "radius": 10
+        },
+        "heavy": {
+          "mass": 8.0,
+          "radius": 13
+        }
+      },
+      "walls": [
+        {
+          "id": "wall_left",
+          "x": 0,
+          "y1": 0,
+          "y2": 500
+        },
+        {
+          "id": "wall_right",
+          "x": 600,
+          "y1": 0,
+          "y2": 500
+        },
+        {
+          "id": "wall_top",
+          "y": 500,
+          "x1": 0,
+          "x2": 600
+        },
+        {
+          "id": "wall_bottom",
+          "y": 0,
+          "x1": 0,
+          "x2": 600
+        }
+      ],
+      "zones": [
+        {
+          "id": "zone_A",
+          "x1": 50,
+          "y1": 300,
+          "x2": 250,
+          "y2": 490
+        },
+        {
+          "id": "zone_B",
+          "x1": 350,
+          "y1": 200,
+          "x2": 550,
+          "y2": 420
+        }
+      ],
+      "bins": [
+        {
+          "id": "bin_left",
+          "x1": 0,
+          "x2": 200,
+          "y1": 0,
+          "y2": 15
+        },
+        {
+          "id": "bin_center",
+          "x1": 200,
+          "x2": 400,
+          "y1": 0,
+          "y2": 15
+        },
+        {
+          "id": "bin_right",
+          "x1": 400,
+          "x2": 600,
+          "y1": 0,
+          "y2": 15
+        }
+      ],
+      "targets": [
+        {
+          "id": "target_A",
+          "x": 300,
+          "y": 250,
+          "radius": 25
+        }
+      ]
+    },
+    "hidden_rules": [
+      {
+        "type": "drag_zone",
+        "zone_id": "zone_B",
+        "value": "high"
+      }
+    ],
+    "observations": [
+      {
+        "object_type": "medium",
+        "start": [
+          150.44,
+          404.23
+        ],
+        "velocity": [
+          157.71,
+          29.74
+        ],
+        "event_trace": [
+          {
+            "t": 0.64,
+            "event": "zone_exit",
+            "zone": "zone_A"
+          },
+          {
+            "t": 2.86,
+            "event": "wall_hit",
+            "wall": "wall_right"
+          },
+          {
+            "t": 6.04,
+            "event": "zone_enter",
+            "zone": "zone_A"
+          },
+          {
+            "t": 7.85,
+            "event": "zone_exit",
+            "zone": "zone_A"
+          }
+        ],
+        "final_region": "open",
+        "escape": false
+      },
+      {
+        "object_type": "heavy",
+        "start": [
+          174.17,
+          376.2
+        ],
+        "velocity": [
+          -108.36,
+          13.76
+        ],
+        "event_trace": [
+          {
+            "t": 1.15,
+            "event": "zone_exit",
+            "zone": "zone_A"
+          },
+          {
+            "t": 1.61,
+            "event": "wall_hit",
+            "wall": "wall_left"
+          },
+          {
+            "t": 2.27,
+            "event": "zone_enter",
+            "zone": "zone_A"
+          },
+          {
+            "t": 4.91,
+            "event": "zone_exit",
+            "zone": "zone_A"
+          },
+          {
+            "t": 6.23,
+            "event": "zone_enter",
+            "zone": "zone_B"
+          }
+        ],
+        "final_region": "zone_B",
+        "escape": false
+      },
+      {
+        "object_type": "medium",
+        "start": [
+          141.15,
+          406.28
+        ],
+        "velocity": [
+          -218.18,
+          -139.2
+        ],
+        "event_trace": [
+          {
+            "t": 0.42,
+            "event": "zone_exit",
+            "zone": "zone_A"
+          },
+          {
+            "t": 0.65,
+            "event": "wall_hit",
+            "wall": "wall_left"
+          },
+          {
+            "t": 2.58,
+            "event": "bin_land",
+            "bin": "bin_center"
+          },
+          {
+            "t": 2.67,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.58,
+            "event": "wall_hit",
+            "wall": "wall_right"
+          },
+          {
+            "t": 5.05,
+            "event": "zone_enter",
+            "zone": "zone_B"
+          }
+        ],
+        "final_region": "zone_B",
+        "escape": false
+      }
+    ],
+    "scenarios": [
+      {
+        "scenario_id": "scenario_0",
+        "object_type": "light",
+        "start_x": 459.62,
+        "start_y": 259.52,
+        "velocity_x": -97.08,
+        "velocity_y": 38.7,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_1",
+        "object_type": "medium",
+        "start_x": 441.92,
+        "start_y": 242.23,
+        "velocity_x": -246.25,
+        "velocity_y": 34.69,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_2",
+        "object_type": "heavy",
+        "start_x": 309.34,
+        "start_y": 404.75,
+        "velocity_x": -2.47,
+        "velocity_y": -164.03,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_3",
+        "object_type": "heavy",
+        "start_x": 439.35,
+        "start_y": 411.62,
+        "velocity_x": -267.56,
+        "velocity_y": -26.58,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_4",
+        "object_type": "medium",
+        "start_x": 236.45,
+        "start_y": 280.87,
+        "velocity_x": 65.78,
+        "velocity_y": -182.16,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      }
+    ],
+    "gold": {
+      "scenario_0": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_B",
+        "escape": false
+      },
+      "scenario_1": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_B",
+        "escape": false
+      },
+      "scenario_2": {
+        "landing_bin": "bin_center",
+        "first_collision": "wall_bottom",
+        "target_hit": true,
+        "final_region": "open",
+        "escape": false
+      },
+      "scenario_3": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_B",
+        "escape": false
+      },
+      "scenario_4": {
+        "landing_bin": "bin_center",
+        "first_collision": "wall_bottom",
+        "target_hit": false,
+        "final_region": "zone_B",
+        "escape": false
+      }
+    }
+  },
+  {
+    "task_id": "task_8020_easy",
+    "difficulty": "easy",
+    "seed": 8020,
+    "world": {
+      "world": {
+        "width": 600,
+        "height": 500,
+        "default_gravity": [
+          0.0,
+          -9.8
+        ],
+        "default_restitution": 0.7,
+        "timestep": 0.01,
+        "max_steps": 800
+      },
+      "object_types": {
+        "light": {
+          "mass": 1.0,
+          "radius": 8
+        },
+        "medium": {
+          "mass": 3.0,
+          "radius": 10
+        },
+        "heavy": {
+          "mass": 8.0,
+          "radius": 13
+        }
+      },
+      "walls": [
+        {
+          "id": "wall_left",
+          "x": 0,
+          "y1": 0,
+          "y2": 500
+        },
+        {
+          "id": "wall_right",
+          "x": 600,
+          "y1": 0,
+          "y2": 500
+        },
+        {
+          "id": "wall_top",
+          "y": 500,
+          "x1": 0,
+          "x2": 600
+        },
+        {
+          "id": "wall_bottom",
+          "y": 0,
+          "x1": 0,
+          "x2": 600
+        }
+      ],
+      "zones": [
+        {
+          "id": "zone_A",
+          "x1": 50,
+          "y1": 300,
+          "x2": 250,
+          "y2": 490
+        },
+        {
+          "id": "zone_B",
+          "x1": 350,
+          "y1": 200,
+          "x2": 550,
+          "y2": 420
+        }
+      ],
+      "bins": [
+        {
+          "id": "bin_left",
+          "x1": 0,
+          "x2": 200,
+          "y1": 0,
+          "y2": 15
+        },
+        {
+          "id": "bin_center",
+          "x1": 200,
+          "x2": 400,
+          "y1": 0,
+          "y2": 15
+        },
+        {
+          "id": "bin_right",
+          "x1": 400,
+          "x2": 600,
+          "y1": 0,
+          "y2": 15
+        }
+      ],
+      "targets": [
+        {
+          "id": "target_A",
+          "x": 300,
+          "y": 250,
+          "radius": 25
+        }
+      ]
+    },
+    "hidden_rules": [
+      {
+        "type": "drag_zone",
+        "zone_id": "zone_B",
+        "value": "medium"
+      }
+    ],
+    "observations": [
+      {
+        "object_type": "light",
+        "start": [
+          153.8,
+          342.79
+        ],
+        "velocity": [
+          70.89,
+          -161.14
+        ],
+        "event_trace": [
+          {
+            "t": 0.27,
+            "event": "zone_exit",
+            "zone": "zone_A"
+          },
+          {
+            "t": 1.93,
+            "event": "bin_land",
+            "bin": "bin_center"
+          },
+          {
+            "t": 2.01,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 3.71,
+            "event": "zone_enter",
+            "zone": "zone_B"
+          }
+        ],
+        "final_region": "zone_B",
+        "escape": false
+      },
+      {
+        "object_type": "medium",
+        "start": [
+          467.47,
+          239.67
+        ],
+        "velocity": [
+          4.85,
+          -198.78
+        ],
+        "event_trace": [
+          {
+            "t": 1.25,
+            "event": "zone_exit",
+            "zone": "zone_B"
+          },
+          {
+            "t": 7.18,
+            "event": "bin_land",
+            "bin": "bin_right"
+          },
+          {
+            "t": 7.42,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          }
+        ],
+        "final_region": "open",
+        "escape": false
+      },
+      {
+        "object_type": "medium",
+        "start": [
+          103.09,
+          295.73
+        ],
+        "velocity": [
+          143.26,
+          -17.6
+        ],
+        "event_trace": [
+          {
+            "t": 1.25,
+            "event": "target_hit",
+            "target": "target_A"
+          },
+          {
+            "t": 1.73,
+            "event": "zone_enter",
+            "zone": "zone_B"
+          }
+        ],
+        "final_region": "zone_B",
+        "escape": false
+      }
+    ],
+    "scenarios": [
+      {
+        "scenario_id": "scenario_0",
+        "object_type": "medium",
+        "start_x": 195.35,
+        "start_y": 314.39,
+        "velocity_x": -105.24,
+        "velocity_y": -194.16,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_1",
+        "object_type": "heavy",
+        "start_x": 503.37,
+        "start_y": 273.05,
+        "velocity_x": 0.95,
+        "velocity_y": -127.88,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_2",
+        "object_type": "light",
+        "start_x": 285.32,
+        "start_y": 359.05,
+        "velocity_x": 17.91,
+        "velocity_y": -152.53,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_3",
+        "object_type": "light",
+        "start_x": 161.43,
+        "start_y": 273.8,
+        "velocity_x": -18.43,
+        "velocity_y": -91.96,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_4",
+        "object_type": "light",
+        "start_x": 543.02,
+        "start_y": 375.94,
+        "velocity_x": -13.27,
+        "velocity_y": -158.3,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      }
+    ],
+    "gold": {
+      "scenario_0": {
+        "landing_bin": "bin_left",
+        "first_collision": "wall_bottom",
+        "target_hit": false,
+        "final_region": "zone_B",
+        "escape": false
+      },
+      "scenario_1": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_B",
+        "escape": false
+      },
+      "scenario_2": {
+        "landing_bin": "bin_center",
+        "first_collision": "wall_bottom",
+        "target_hit": true,
+        "final_region": "zone_B",
+        "escape": false
+      },
+      "scenario_3": {
+        "landing_bin": "bin_left",
+        "first_collision": "wall_bottom",
+        "target_hit": false,
+        "final_region": "open",
+        "escape": false
+      },
+      "scenario_4": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_B",
+        "escape": false
+      }
+    }
+  },
+  {
+    "task_id": "task_8060_easy",
+    "difficulty": "easy",
+    "seed": 8060,
+    "world": {
+      "world": {
+        "width": 600,
+        "height": 500,
+        "default_gravity": [
+          0.0,
+          -9.8
+        ],
+        "default_restitution": 0.7,
+        "timestep": 0.01,
+        "max_steps": 800
+      },
+      "object_types": {
+        "light": {
+          "mass": 1.0,
+          "radius": 8
+        },
+        "medium": {
+          "mass": 3.0,
+          "radius": 10
+        },
+        "heavy": {
+          "mass": 8.0,
+          "radius": 13
+        }
+      },
+      "walls": [
+        {
+          "id": "wall_left",
+          "x": 0,
+          "y1": 0,
+          "y2": 500
+        },
+        {
+          "id": "wall_right",
+          "x": 600,
+          "y1": 0,
+          "y2": 500
+        },
+        {
+          "id": "wall_top",
+          "y": 500,
+          "x1": 0,
+          "x2": 600
+        },
+        {
+          "id": "wall_bottom",
+          "y": 0,
+          "x1": 0,
+          "x2": 600
+        }
+      ],
+      "zones": [
+        {
+          "id": "zone_A",
+          "x1": 50,
+          "y1": 300,
+          "x2": 250,
+          "y2": 490
+        },
+        {
+          "id": "zone_B",
+          "x1": 350,
+          "y1": 200,
+          "x2": 550,
+          "y2": 420
+        }
+      ],
+      "bins": [
+        {
+          "id": "bin_left",
+          "x1": 0,
+          "x2": 200,
+          "y1": 0,
+          "y2": 15
+        },
+        {
+          "id": "bin_center",
+          "x1": 200,
+          "x2": 400,
+          "y1": 0,
+          "y2": 15
+        },
+        {
+          "id": "bin_right",
+          "x1": 400,
+          "x2": 600,
+          "y1": 0,
+          "y2": 15
+        }
+      ],
+      "targets": [
+        {
+          "id": "target_A",
+          "x": 300,
+          "y": 250,
+          "radius": 25
+        }
+      ]
+    },
+    "hidden_rules": [
+      {
+        "type": "drag_zone",
+        "zone_id": "zone_B",
+        "value": "high"
+      }
+    ],
+    "observations": [
+      {
+        "object_type": "medium",
+        "start": [
+          186.47,
+          410.86
+        ],
+        "velocity": [
+          77.89,
+          -148.25
+        ],
+        "event_trace": [
+          {
+            "t": 0.73,
+            "event": "zone_exit",
+            "zone": "zone_A"
+          },
+          {
+            "t": 2.47,
+            "event": "bin_land",
+            "bin": "bin_center"
+          },
+          {
+            "t": 2.56,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.34,
+            "event": "zone_enter",
+            "zone": "zone_B"
+          },
+          {
+            "t": 4.74,
+            "event": "stop"
+          }
+        ],
+        "final_region": "zone_B",
+        "escape": false
+      },
+      {
+        "object_type": "heavy",
+        "start": [
+          108.56,
+          304.44
+        ],
+        "velocity": [
+          -109.65,
+          -138.98
+        ],
+        "event_trace": [
+          {
+            "t": 0.04,
+            "event": "zone_exit",
+            "zone": "zone_A"
+          },
+          {
+            "t": 1.0,
+            "event": "wall_hit",
+            "wall": "wall_left"
+          },
+          {
+            "t": 1.95,
+            "event": "bin_land",
+            "bin": "bin_left"
+          },
+          {
+            "t": 2.05,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.59,
+            "event": "target_hit",
+            "target": "target_A"
+          },
+          {
+            "t": 5.57,
+            "event": "zone_enter",
+            "zone": "zone_B"
+          }
+        ],
+        "final_region": "zone_B",
+        "escape": false
+      },
+      {
+        "object_type": "light",
+        "start": [
+          157.58,
+          242.88
+        ],
+        "velocity": [
+          -127.69,
+          -152.1
+        ],
+        "event_trace": [
+          {
+            "t": 1.24,
+            "event": "wall_hit",
+            "wall": "wall_left"
+          },
+          {
+            "t": 1.44,
+            "event": "bin_land",
+            "bin": "bin_left"
+          },
+          {
+            "t": 1.53,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.16,
+            "event": "zone_enter",
+            "zone": "zone_B"
+          }
+        ],
+        "final_region": "zone_B",
+        "escape": false
+      }
+    ],
+    "scenarios": [
+      {
+        "scenario_id": "scenario_0",
+        "object_type": "light",
+        "start_x": 199.11,
+        "start_y": 228.45,
+        "velocity_x": -94.79,
+        "velocity_y": -190.24,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_1",
+        "object_type": "light",
+        "start_x": 374.16,
+        "start_y": 361.78,
+        "velocity_x": -105.81,
+        "velocity_y": -139.48,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_2",
+        "object_type": "medium",
+        "start_x": 344.98,
+        "start_y": 410.62,
+        "velocity_x": -23.75,
+        "velocity_y": -93.25,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_3",
+        "object_type": "light",
+        "start_x": 487.38,
+        "start_y": 390.89,
+        "velocity_x": -149.89,
+        "velocity_y": -47.05,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_4",
+        "object_type": "medium",
+        "start_x": 472.04,
+        "start_y": 399.26,
+        "velocity_x": -292.25,
+        "velocity_y": -14.03,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      }
+    ],
+    "gold": {
+      "scenario_0": {
+        "landing_bin": "bin_left",
+        "first_collision": "wall_bottom",
+        "target_hit": false,
+        "final_region": "zone_B",
+        "escape": false
+      },
+      "scenario_1": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_B",
+        "escape": false
+      },
+      "scenario_2": {
+        "landing_bin": "bin_center",
+        "first_collision": "wall_bottom",
+        "target_hit": true,
+        "final_region": "open",
+        "escape": false
+      },
+      "scenario_3": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_B",
+        "escape": false
+      },
+      "scenario_4": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_B",
+        "escape": false
+      }
+    }
+  },
+  {
+    "task_id": "task_8072_easy",
+    "difficulty": "easy",
+    "seed": 8072,
+    "world": {
+      "world": {
+        "width": 600,
+        "height": 500,
+        "default_gravity": [
+          0.0,
+          -9.8
+        ],
+        "default_restitution": 0.7,
+        "timestep": 0.01,
+        "max_steps": 800
+      },
+      "object_types": {
+        "light": {
+          "mass": 1.0,
+          "radius": 8
+        },
+        "medium": {
+          "mass": 3.0,
+          "radius": 10
+        },
+        "heavy": {
+          "mass": 8.0,
+          "radius": 13
+        }
+      },
+      "walls": [
+        {
+          "id": "wall_left",
+          "x": 0,
+          "y1": 0,
+          "y2": 500
+        },
+        {
+          "id": "wall_right",
+          "x": 600,
+          "y1": 0,
+          "y2": 500
+        },
+        {
+          "id": "wall_top",
+          "y": 500,
+          "x1": 0,
+          "x2": 600
+        },
+        {
+          "id": "wall_bottom",
+          "y": 0,
+          "x1": 0,
+          "x2": 600
+        }
+      ],
+      "zones": [
+        {
+          "id": "zone_A",
+          "x1": 50,
+          "y1": 300,
+          "x2": 250,
+          "y2": 490
+        },
+        {
+          "id": "zone_B",
+          "x1": 350,
+          "y1": 200,
+          "x2": 550,
+          "y2": 420
+        }
+      ],
+      "bins": [
+        {
+          "id": "bin_left",
+          "x1": 0,
+          "x2": 200,
+          "y1": 0,
+          "y2": 15
+        },
+        {
+          "id": "bin_center",
+          "x1": 200,
+          "x2": 400,
+          "y1": 0,
+          "y2": 15
+        },
+        {
+          "id": "bin_right",
+          "x1": 400,
+          "x2": 600,
+          "y1": 0,
+          "y2": 15
+        }
+      ],
+      "targets": [
+        {
+          "id": "target_A",
+          "x": 300,
+          "y": 250,
+          "radius": 25
+        }
+      ]
+    },
+    "hidden_rules": [
+      {
+        "type": "drag_zone",
+        "zone_id": "zone_B",
+        "value": "medium"
+      }
+    ],
+    "observations": [
+      {
+        "object_type": "light",
+        "start": [
+          214.86,
+          335.57
+        ],
+        "velocity": [
+          -67.02,
+          -197.65
+        ],
+        "event_trace": [
+          {
+            "t": 0.18,
+            "event": "zone_exit",
+            "zone": "zone_A"
+          },
+          {
+            "t": 1.57,
+            "event": "bin_land",
+            "bin": "bin_left"
+          },
+          {
+            "t": 1.64,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 3.21,
+            "event": "wall_hit",
+            "wall": "wall_left"
+          },
+          {
+            "t": 4.28,
+            "event": "zone_enter",
+            "zone": "zone_A"
+          },
+          {
+            "t": 5.38,
+            "event": "zone_exit",
+            "zone": "zone_A"
+          },
+          {
+            "t": 5.47,
+            "event": "wall_hit",
+            "wall": "wall_top"
+          },
+          {
+            "t": 5.6,
+            "event": "zone_enter",
+            "zone": "zone_A"
+          },
+          {
+            "t": 7.71,
+            "event": "zone_exit",
+            "zone": "zone_A"
+          }
+        ],
+        "final_region": "open",
+        "escape": false
+      },
+      {
+        "object_type": "heavy",
+        "start": [
+          518.93,
+          314.36
+        ],
+        "velocity": [
+          198.38,
+          -191.74
+        ],
+        "event_trace": [
+          {
+            "t": 0.34,
+            "event": "zone_exit",
+            "zone": "zone_B"
+          },
+          {
+            "t": 1.79,
+            "event": "wall_hit",
+            "wall": "wall_right"
+          },
+          {
+            "t": 4.99,
+            "event": "bin_land",
+            "bin": "bin_right"
+          },
+          {
+            "t": 5.18,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          }
+        ],
+        "final_region": "open",
+        "escape": false
+      },
+      {
+        "object_type": "light",
+        "start": [
+          335.47,
+          230.78
+        ],
+        "velocity": [
+          102.41,
+          -129.94
+        ],
+        "event_trace": [
+          {
+            "t": 0.15,
+            "event": "zone_enter",
+            "zone": "zone_B"
+          },
+          {
+            "t": 0.27,
+            "event": "zone_exit",
+            "zone": "zone_B"
+          },
+          {
+            "t": 2.5,
+            "event": "bin_land",
+            "bin": "bin_right"
+          },
+          {
+            "t": 2.66,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.62,
+            "event": "wall_hit",
+            "wall": "wall_right"
+          },
+          {
+            "t": 7.13,
+            "event": "zone_enter",
+            "zone": "zone_B"
+          }
+        ],
+        "final_region": "zone_B",
+        "escape": false
+      }
+    ],
+    "scenarios": [
+      {
+        "scenario_id": "scenario_0",
+        "object_type": "medium",
+        "start_x": 530.5,
+        "start_y": 268.05,
+        "velocity_x": -7.03,
+        "velocity_y": -70.33,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_1",
+        "object_type": "medium",
+        "start_x": 113.64,
+        "start_y": 210.32,
+        "velocity_x": 263.06,
+        "velocity_y": -44.14,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_2",
+        "object_type": "heavy",
+        "start_x": 316.7,
+        "start_y": 366.1,
+        "velocity_x": 2.27,
+        "velocity_y": -138.19,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_3",
+        "object_type": "light",
+        "start_x": 525.4,
+        "start_y": 287.87,
+        "velocity_x": -241.26,
+        "velocity_y": -152.45,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_4",
+        "object_type": "medium",
+        "start_x": 180.3,
+        "start_y": 218.31,
+        "velocity_x": 117.11,
+        "velocity_y": -137.49,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      }
+    ],
+    "gold": {
+      "scenario_0": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_B",
+        "escape": false
+      },
+      "scenario_1": {
+        "landing_bin": "bin_center",
+        "first_collision": "wall_right",
+        "target_hit": false,
+        "final_region": "open",
+        "escape": false
+      },
+      "scenario_2": {
+        "landing_bin": "bin_center",
+        "first_collision": "wall_bottom",
+        "target_hit": true,
+        "final_region": "open",
+        "escape": false
+      },
+      "scenario_3": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_B",
+        "escape": false
+      },
+      "scenario_4": {
+        "landing_bin": "bin_center",
+        "first_collision": "wall_bottom",
+        "target_hit": false,
+        "final_region": "zone_B",
+        "escape": false
+      }
+    }
+  },
+  {
+    "task_id": "task_8087_easy",
+    "difficulty": "easy",
+    "seed": 8087,
+    "world": {
+      "world": {
+        "width": 600,
+        "height": 500,
+        "default_gravity": [
+          0.0,
+          -9.8
+        ],
+        "default_restitution": 0.7,
+        "timestep": 0.01,
+        "max_steps": 800
+      },
+      "object_types": {
+        "light": {
+          "mass": 1.0,
+          "radius": 8
+        },
+        "medium": {
+          "mass": 3.0,
+          "radius": 10
+        },
+        "heavy": {
+          "mass": 8.0,
+          "radius": 13
+        }
+      },
+      "walls": [
+        {
+          "id": "wall_left",
+          "x": 0,
+          "y1": 0,
+          "y2": 500
+        },
+        {
+          "id": "wall_right",
+          "x": 600,
+          "y1": 0,
+          "y2": 500
+        },
+        {
+          "id": "wall_top",
+          "y": 500,
+          "x1": 0,
+          "x2": 600
+        },
+        {
+          "id": "wall_bottom",
+          "y": 0,
+          "x1": 0,
+          "x2": 600
+        }
+      ],
+      "zones": [
+        {
+          "id": "zone_A",
+          "x1": 50,
+          "y1": 300,
+          "x2": 250,
+          "y2": 490
+        },
+        {
+          "id": "zone_B",
+          "x1": 350,
+          "y1": 200,
+          "x2": 550,
+          "y2": 420
+        }
+      ],
+      "bins": [
+        {
+          "id": "bin_left",
+          "x1": 0,
+          "x2": 200,
+          "y1": 0,
+          "y2": 15
+        },
+        {
+          "id": "bin_center",
+          "x1": 200,
+          "x2": 400,
+          "y1": 0,
+          "y2": 15
+        },
+        {
+          "id": "bin_right",
+          "x1": 400,
+          "x2": 600,
+          "y1": 0,
+          "y2": 15
+        }
+      ],
+      "targets": [
+        {
+          "id": "target_A",
+          "x": 300,
+          "y": 250,
+          "radius": 25
+        }
+      ]
+    },
+    "hidden_rules": [
+      {
+        "type": "drag_zone",
+        "zone_id": "zone_B",
+        "value": "high"
+      }
+    ],
+    "observations": [
+      {
+        "object_type": "heavy",
+        "start": [
+          103.06,
+          367.51
+        ],
+        "velocity": [
+          98.92,
+          -36.41
+        ],
+        "event_trace": [
+          {
+            "t": 1.49,
+            "event": "zone_exit",
+            "zone": "zone_A"
+          },
+          {
+            "t": 2.01,
+            "event": "target_hit",
+            "target": "target_A"
+          },
+          {
+            "t": 2.5,
+            "event": "zone_enter",
+            "zone": "zone_B"
+          }
+        ],
+        "final_region": "zone_B",
+        "escape": false
+      },
+      {
+        "object_type": "light",
+        "start": [
+          288.03,
+          288.28
+        ],
+        "velocity": [
+          26.78,
+          -76.3
+        ],
+        "event_trace": [
+          {
+            "t": 0.19,
+            "event": "target_hit",
+            "target": "target_A"
+          },
+          {
+            "t": 3.01,
+            "event": "bin_land",
+            "bin": "bin_center"
+          },
+          {
+            "t": 3.15,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.6,
+            "event": "zone_enter",
+            "zone": "zone_B"
+          },
+          {
+            "t": 6.92,
+            "event": "stop"
+          }
+        ],
+        "final_region": "zone_B",
+        "escape": false
+      },
+      {
+        "object_type": "heavy",
+        "start": [
+          53.89,
+          204.68
+        ],
+        "velocity": [
+          198.7,
+          -47.69
+        ],
+        "event_trace": [
+          {
+            "t": 2.75,
+            "event": "wall_hit",
+            "wall": "wall_right"
+          },
+          {
+            "t": 3.04,
+            "event": "bin_land",
+            "bin": "bin_right"
+          },
+          {
+            "t": 3.23,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.07,
+            "event": "wall_hit",
+            "wall": "wall_left"
+          }
+        ],
+        "final_region": "open",
+        "escape": false
+      }
+    ],
+    "scenarios": [
+      {
+        "scenario_id": "scenario_0",
+        "object_type": "light",
+        "start_x": 522.02,
+        "start_y": 376.91,
+        "velocity_x": 106.62,
+        "velocity_y": -33.65,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_1",
+        "object_type": "medium",
+        "start_x": 502.73,
+        "start_y": 282.68,
+        "velocity_x": 265.24,
+        "velocity_y": -173.28,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_2",
+        "object_type": "heavy",
+        "start_x": 316.61,
+        "start_y": 355.37,
+        "velocity_x": -50.89,
+        "velocity_y": -150.21,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_3",
+        "object_type": "heavy",
+        "start_x": 453.4,
+        "start_y": 213.22,
+        "velocity_x": -192.08,
+        "velocity_y": -38.97,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_4",
+        "object_type": "light",
+        "start_x": 283.96,
+        "start_y": 365.01,
+        "velocity_x": -248.75,
+        "velocity_y": 29.79,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      }
+    ],
+    "gold": {
+      "scenario_0": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_B",
+        "escape": false
+      },
+      "scenario_1": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_B",
+        "escape": false
+      },
+      "scenario_2": {
+        "landing_bin": "bin_center",
+        "first_collision": "wall_bottom",
+        "target_hit": true,
+        "final_region": "zone_A",
+        "escape": false
+      },
+      "scenario_3": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_B",
+        "escape": false
+      },
+      "scenario_4": {
+        "landing_bin": null,
+        "first_collision": "wall_left",
+        "target_hit": false,
+        "final_region": "zone_B",
+        "escape": false
+      }
+    }
+  },
+  {
+    "task_id": "task_8000_medium",
+    "difficulty": "medium",
+    "seed": 8000,
+    "world": {
+      "world": {
+        "width": 600,
+        "height": 500,
+        "default_gravity": [
+          0.0,
+          -9.8
+        ],
+        "default_restitution": 0.7,
+        "timestep": 0.01,
+        "max_steps": 800
+      },
+      "object_types": {
+        "light": {
+          "mass": 1.0,
+          "radius": 8
+        },
+        "medium": {
+          "mass": 3.0,
+          "radius": 10
+        },
+        "heavy": {
+          "mass": 8.0,
+          "radius": 13
+        }
+      },
+      "walls": [
+        {
+          "id": "wall_left",
+          "x": 0,
+          "y1": 0,
+          "y2": 500
+        },
+        {
+          "id": "wall_right",
+          "x": 600,
+          "y1": 0,
+          "y2": 500
+        },
+        {
+          "id": "wall_top",
+          "y": 500,
+          "x1": 0,
+          "x2": 600
+        },
+        {
+          "id": "wall_bottom",
+          "y": 0,
+          "x1": 0,
+          "x2": 600
+        }
+      ],
+      "zones": [
+        {
+          "id": "zone_A",
+          "x1": 50,
+          "y1": 300,
+          "x2": 250,
+          "y2": 490
+        },
+        {
+          "id": "zone_B",
+          "x1": 350,
+          "y1": 200,
+          "x2": 550,
+          "y2": 420
+        }
+      ],
+      "bins": [
+        {
+          "id": "bin_left",
+          "x1": 0,
+          "x2": 200,
+          "y1": 0,
+          "y2": 15
+        },
+        {
+          "id": "bin_center",
+          "x1": 200,
+          "x2": 400,
+          "y1": 0,
+          "y2": 15
+        },
+        {
+          "id": "bin_right",
+          "x1": 400,
+          "x2": 600,
+          "y1": 0,
+          "y2": 15
+        }
+      ],
+      "targets": [
+        {
+          "id": "target_A",
+          "x": 300,
+          "y": 250,
+          "radius": 25
+        }
+      ]
+    },
+    "hidden_rules": [
+      {
+        "type": "surface_restitution",
+        "wall_id": "wall_top",
+        "value": "sticky"
+      },
+      {
+        "type": "drag_zone",
+        "zone_id": "zone_B",
+        "value": "high"
+      }
+    ],
+    "observations": [
+      {
+        "object_type": "light",
+        "start": [
+          191.39,
+          378.16
+        ],
+        "velocity": [
+          -132.66,
+          -137.8
+        ],
+        "event_trace": [
+          {
+            "t": 0.56,
+            "event": "zone_exit",
+            "zone": "zone_A"
+          },
+          {
+            "t": 1.45,
+            "event": "wall_hit",
+            "wall": "wall_left"
+          },
+          {
+            "t": 2.43,
+            "event": "bin_land",
+            "bin": "bin_left"
+          },
+          {
+            "t": 2.52,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.71,
+            "event": "target_hit",
+            "target": "target_A"
+          },
+          {
+            "t": 5.22,
+            "event": "zone_enter",
+            "zone": "zone_B"
+          }
+        ],
+        "final_region": "zone_B",
+        "escape": false
+      },
+      {
+        "object_type": "heavy",
+        "start": [
+          84.68,
+          312.78
+        ],
+        "velocity": [
+          -174.37,
+          -39.26
+        ],
+        "event_trace": [
+          {
+            "t": 0.2,
+            "event": "zone_exit",
+            "zone": "zone_A"
+          },
+          {
+            "t": 0.49,
+            "event": "wall_hit",
+            "wall": "wall_left"
+          },
+          {
+            "t": 4.76,
+            "event": "bin_land",
+            "bin": "bin_right"
+          },
+          {
+            "t": 4.93,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.41,
+            "event": "wall_hit",
+            "wall": "wall_right"
+          }
+        ],
+        "final_region": "open",
+        "escape": false
+      },
+      {
+        "object_type": "light",
+        "start": [
+          325.1,
+          226.72
+        ],
+        "velocity": [
+          -30.49,
+          -145.06
+        ],
+        "event_trace": [
+          {
+            "t": 1.4,
+            "event": "bin_land",
+            "bin": "bin_center"
+          },
+          {
+            "t": 1.49,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.6,
+            "event": "zone_enter",
+            "zone": "zone_A"
+          },
+          {
+            "t": 7.42,
+            "event": "zone_exit",
+            "zone": "zone_A"
+          },
+          {
+            "t": 7.61,
+            "event": "wall_hit",
+            "wall": "wall_top"
+          }
+        ],
+        "final_region": "open",
+        "escape": false
+      }
+    ],
+    "scenarios": [
+      {
+        "scenario_id": "scenario_0",
+        "object_type": "light",
+        "start_x": 518.1,
+        "start_y": 333.24,
+        "velocity_x": -250.08,
+        "velocity_y": -100.63,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_1",
+        "object_type": "light",
+        "start_x": 175.74,
+        "start_y": 205.07,
+        "velocity_x": 32.87,
+        "velocity_y": -175.92,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_2",
+        "object_type": "heavy",
+        "start_x": 286.68,
+        "start_y": 389.56,
+        "velocity_x": -78.32,
+        "velocity_y": -166.19,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_3",
+        "object_type": "heavy",
+        "start_x": 479.79,
+        "start_y": 405.95,
+        "velocity_x": 260.83,
+        "velocity_y": -8.95,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_4",
+        "object_type": "light",
+        "start_x": 285.77,
+        "start_y": 354.06,
+        "velocity_x": 29.08,
+        "velocity_y": -122.58,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      }
+    ],
+    "gold": {
+      "scenario_0": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_B",
+        "escape": false
+      },
+      "scenario_1": {
+        "landing_bin": "bin_center",
+        "first_collision": "wall_bottom",
+        "target_hit": true,
+        "final_region": "open",
+        "escape": false
+      },
+      "scenario_2": {
+        "landing_bin": "bin_left",
+        "first_collision": "wall_bottom",
+        "target_hit": false,
+        "final_region": "zone_A",
+        "escape": false
+      },
+      "scenario_3": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_B",
+        "escape": false
+      },
+      "scenario_4": {
+        "landing_bin": "bin_center",
+        "first_collision": "wall_bottom",
+        "target_hit": true,
+        "final_region": "zone_B",
+        "escape": false
+      }
+    }
+  },
+  {
+    "task_id": "task_8012_medium",
+    "difficulty": "medium",
+    "seed": 8012,
+    "world": {
+      "world": {
+        "width": 600,
+        "height": 500,
+        "default_gravity": [
+          0.0,
+          -9.8
+        ],
+        "default_restitution": 0.7,
+        "timestep": 0.01,
+        "max_steps": 800
+      },
+      "object_types": {
+        "light": {
+          "mass": 1.0,
+          "radius": 8
+        },
+        "medium": {
+          "mass": 3.0,
+          "radius": 10
+        },
+        "heavy": {
+          "mass": 8.0,
+          "radius": 13
+        }
+      },
+      "walls": [
+        {
+          "id": "wall_left",
+          "x": 0,
+          "y1": 0,
+          "y2": 500
+        },
+        {
+          "id": "wall_right",
+          "x": 600,
+          "y1": 0,
+          "y2": 500
+        },
+        {
+          "id": "wall_top",
+          "y": 500,
+          "x1": 0,
+          "x2": 600
+        },
+        {
+          "id": "wall_bottom",
+          "y": 0,
+          "x1": 0,
+          "x2": 600
+        }
+      ],
+      "zones": [
+        {
+          "id": "zone_A",
+          "x1": 50,
+          "y1": 300,
+          "x2": 250,
+          "y2": 490
+        },
+        {
+          "id": "zone_B",
+          "x1": 350,
+          "y1": 200,
+          "x2": 550,
+          "y2": 420
+        }
+      ],
+      "bins": [
+        {
+          "id": "bin_left",
+          "x1": 0,
+          "x2": 200,
+          "y1": 0,
+          "y2": 15
+        },
+        {
+          "id": "bin_center",
+          "x1": 200,
+          "x2": 400,
+          "y1": 0,
+          "y2": 15
+        },
+        {
+          "id": "bin_right",
+          "x1": 400,
+          "x2": 600,
+          "y1": 0,
+          "y2": 15
+        }
+      ],
+      "targets": [
+        {
+          "id": "target_A",
+          "x": 300,
+          "y": 250,
+          "radius": 25
+        }
+      ]
+    },
+    "hidden_rules": [
+      {
+        "type": "drag_zone",
+        "zone_id": "zone_A",
+        "value": "medium"
+      },
+      {
+        "type": "gravity_zone",
+        "zone_id": "zone_B",
+        "value": "reversed"
+      }
+    ],
+    "observations": [
+      {
+        "object_type": "light",
+        "start": [
+          216.33,
+          347.28
+        ],
+        "velocity": [
+          241.49,
+          -162.87
+        ],
+        "event_trace": [
+          {
+            "t": 0.26,
+            "event": "zone_exit",
+            "zone": "zone_A"
+          },
+          {
+            "t": 1.83,
+            "event": "zone_enter",
+            "zone": "zone_B"
+          },
+          {
+            "t": 2.6,
+            "event": "zone_exit",
+            "zone": "zone_B"
+          },
+          {
+            "t": 5.41,
+            "event": "bin_land",
+            "bin": "bin_right"
+          },
+          {
+            "t": 5.59,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.76,
+            "event": "wall_hit",
+            "wall": "wall_right"
+          }
+        ],
+        "final_region": "open",
+        "escape": false
+      },
+      {
+        "object_type": "heavy",
+        "start": [
+          382.92,
+          375.33
+        ],
+        "velocity": [
+          -165.53,
+          -114.6
+        ],
+        "event_trace": [
+          {
+            "t": 0.2,
+            "event": "zone_exit",
+            "zone": "zone_B"
+          },
+          {
+            "t": 2.32,
+            "event": "wall_hit",
+            "wall": "wall_left"
+          },
+          {
+            "t": 2.89,
+            "event": "bin_land",
+            "bin": "bin_left"
+          },
+          {
+            "t": 3.0,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.35,
+            "event": "zone_enter",
+            "zone": "zone_B"
+          },
+          {
+            "t": 7.07,
+            "event": "zone_exit",
+            "zone": "zone_B"
+          },
+          {
+            "t": 7.5,
+            "event": "wall_hit",
+            "wall": "wall_right"
+          }
+        ],
+        "final_region": "open",
+        "escape": false
+      },
+      {
+        "object_type": "heavy",
+        "start": [
+          57.5,
+          287.44
+        ],
+        "velocity": [
+          -184.73,
+          -99.92
+        ],
+        "event_trace": [
+          {
+            "t": 0.32,
+            "event": "wall_hit",
+            "wall": "wall_left"
+          },
+          {
+            "t": 2.44,
+            "event": "bin_land",
+            "bin": "bin_center"
+          },
+          {
+            "t": 2.56,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.96,
+            "event": "wall_hit",
+            "wall": "wall_right"
+          },
+          {
+            "t": 5.52,
+            "event": "zone_enter",
+            "zone": "zone_B"
+          },
+          {
+            "t": 7.73,
+            "event": "zone_exit",
+            "zone": "zone_B"
+          }
+        ],
+        "final_region": "open",
+        "escape": false
+      }
+    ],
+    "scenarios": [
+      {
+        "scenario_id": "scenario_0",
+        "object_type": "light",
+        "start_x": 76.01,
+        "start_y": 384.75,
+        "velocity_x": -66.96,
+        "velocity_y": -43.32,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_1",
+        "object_type": "medium",
+        "start_x": 114.78,
+        "start_y": 409.53,
+        "velocity_x": 159.05,
+        "velocity_y": 23.05,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_2",
+        "object_type": "light",
+        "start_x": 162.44,
+        "start_y": 185.15,
+        "velocity_x": 277.12,
+        "velocity_y": 36.29,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_3",
+        "object_type": "light",
+        "start_x": 335.71,
+        "start_y": 349.27,
+        "velocity_x": -7.79,
+        "velocity_y": -103.41,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_4",
+        "object_type": "heavy",
+        "start_x": 225.81,
+        "start_y": 412.96,
+        "velocity_x": -103.9,
+        "velocity_y": -6.75,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      }
+    ],
+    "gold": {
+      "scenario_0": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_A",
+        "escape": false
+      },
+      "scenario_1": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_A",
+        "escape": false
+      },
+      "scenario_2": {
+        "landing_bin": null,
+        "first_collision": "wall_right",
+        "target_hit": false,
+        "final_region": "zone_A",
+        "escape": false
+      },
+      "scenario_3": {
+        "landing_bin": "bin_center",
+        "first_collision": "wall_bottom",
+        "target_hit": true,
+        "final_region": "open",
+        "escape": false
+      },
+      "scenario_4": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_A",
+        "escape": false
+      }
+    }
+  },
+  {
+    "task_id": "task_8016_medium",
+    "difficulty": "medium",
+    "seed": 8016,
+    "world": {
+      "world": {
+        "width": 600,
+        "height": 500,
+        "default_gravity": [
+          0.0,
+          -9.8
+        ],
+        "default_restitution": 0.7,
+        "timestep": 0.01,
+        "max_steps": 800
+      },
+      "object_types": {
+        "light": {
+          "mass": 1.0,
+          "radius": 8
+        },
+        "medium": {
+          "mass": 3.0,
+          "radius": 10
+        },
+        "heavy": {
+          "mass": 8.0,
+          "radius": 13
+        }
+      },
+      "walls": [
+        {
+          "id": "wall_left",
+          "x": 0,
+          "y1": 0,
+          "y2": 500
+        },
+        {
+          "id": "wall_right",
+          "x": 600,
+          "y1": 0,
+          "y2": 500
+        },
+        {
+          "id": "wall_top",
+          "y": 500,
+          "x1": 0,
+          "x2": 600
+        },
+        {
+          "id": "wall_bottom",
+          "y": 0,
+          "x1": 0,
+          "x2": 600
+        }
+      ],
+      "zones": [
+        {
+          "id": "zone_A",
+          "x1": 50,
+          "y1": 300,
+          "x2": 250,
+          "y2": 490
+        },
+        {
+          "id": "zone_B",
+          "x1": 350,
+          "y1": 200,
+          "x2": 550,
+          "y2": 420
+        }
+      ],
+      "bins": [
+        {
+          "id": "bin_left",
+          "x1": 0,
+          "x2": 200,
+          "y1": 0,
+          "y2": 15
+        },
+        {
+          "id": "bin_center",
+          "x1": 200,
+          "x2": 400,
+          "y1": 0,
+          "y2": 15
+        },
+        {
+          "id": "bin_right",
+          "x1": 400,
+          "x2": 600,
+          "y1": 0,
+          "y2": 15
+        }
+      ],
+      "targets": [
+        {
+          "id": "target_A",
+          "x": 300,
+          "y": 250,
+          "radius": 25
+        }
+      ]
+    },
+    "hidden_rules": [
+      {
+        "type": "gravity_zone",
+        "zone_id": "zone_A",
+        "value": "reversed"
+      },
+      {
+        "type": "drag_zone",
+        "zone_id": "zone_B",
+        "value": "medium"
+      }
+    ],
+    "observations": [
+      {
+        "object_type": "medium",
+        "start": [
+          177.21,
+          404.41
+        ],
+        "velocity": [
+          222.8,
+          -139.05
+        ],
+        "event_trace": [
+          {
+            "t": 0.33,
+            "event": "zone_exit",
+            "zone": "zone_A"
+          },
+          {
+            "t": 0.78,
+            "event": "zone_enter",
+            "zone": "zone_B"
+          }
+        ],
+        "final_region": "zone_B",
+        "escape": false
+      },
+      {
+        "object_type": "light",
+        "start": [
+          383.77,
+          306.2
+        ],
+        "velocity": [
+          -193.08,
+          -98.79
+        ],
+        "event_trace": [
+          {
+            "t": 0.5,
+            "event": "zone_exit",
+            "zone": "zone_B"
+          },
+          {
+            "t": 2.25,
+            "event": "target_hit",
+            "target": "target_A"
+          },
+          {
+            "t": 7.08,
+            "event": "bin_land",
+            "bin": "bin_center"
+          },
+          {
+            "t": 7.28,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          }
+        ],
+        "final_region": "open",
+        "escape": false
+      },
+      {
+        "object_type": "heavy",
+        "start": [
+          157.93,
+          414.56
+        ],
+        "velocity": [
+          -43.85,
+          -84.51
+        ],
+        "event_trace": [
+          {
+            "t": 1.49,
+            "event": "zone_exit",
+            "zone": "zone_A"
+          },
+          {
+            "t": 3.61,
+            "event": "wall_hit",
+            "wall": "wall_left"
+          },
+          {
+            "t": 4.8,
+            "event": "bin_land",
+            "bin": "bin_left"
+          },
+          {
+            "t": 4.94,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          }
+        ],
+        "final_region": "open",
+        "escape": false
+      }
+    ],
+    "scenarios": [
+      {
+        "scenario_id": "scenario_0",
+        "object_type": "heavy",
+        "start_x": 458.81,
+        "start_y": 351.97,
+        "velocity_x": 250.34,
+        "velocity_y": -34.97,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_1",
+        "object_type": "heavy",
+        "start_x": 378.43,
+        "start_y": 182.18,
+        "velocity_x": 70.28,
+        "velocity_y": -153.43,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_2",
+        "object_type": "heavy",
+        "start_x": 501.31,
+        "start_y": 319.59,
+        "velocity_x": -16.26,
+        "velocity_y": -143.08,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_3",
+        "object_type": "heavy",
+        "start_x": 344.82,
+        "start_y": 286.16,
+        "velocity_x": 143.55,
+        "velocity_y": 40.81,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_4",
+        "object_type": "light",
+        "start_x": 322.05,
+        "start_y": 353.04,
+        "velocity_x": -31.38,
+        "velocity_y": -112.26,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      }
+    ],
+    "gold": {
+      "scenario_0": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_B",
+        "escape": false
+      },
+      "scenario_1": {
+        "landing_bin": "bin_right",
+        "first_collision": "wall_bottom",
+        "target_hit": false,
+        "final_region": "zone_B",
+        "escape": false
+      },
+      "scenario_2": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_B",
+        "escape": false
+      },
+      "scenario_3": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_B",
+        "escape": false
+      },
+      "scenario_4": {
+        "landing_bin": "bin_center",
+        "first_collision": "wall_bottom",
+        "target_hit": true,
+        "final_region": "zone_A",
+        "escape": false
+      }
+    }
+  },
+  {
+    "task_id": "task_8020_medium",
+    "difficulty": "medium",
+    "seed": 8020,
+    "world": {
+      "world": {
+        "width": 600,
+        "height": 500,
+        "default_gravity": [
+          0.0,
+          -9.8
+        ],
+        "default_restitution": 0.7,
+        "timestep": 0.01,
+        "max_steps": 800
+      },
+      "object_types": {
+        "light": {
+          "mass": 1.0,
+          "radius": 8
+        },
+        "medium": {
+          "mass": 3.0,
+          "radius": 10
+        },
+        "heavy": {
+          "mass": 8.0,
+          "radius": 13
+        }
+      },
+      "walls": [
+        {
+          "id": "wall_left",
+          "x": 0,
+          "y1": 0,
+          "y2": 500
+        },
+        {
+          "id": "wall_right",
+          "x": 600,
+          "y1": 0,
+          "y2": 500
+        },
+        {
+          "id": "wall_top",
+          "y": 500,
+          "x1": 0,
+          "x2": 600
+        },
+        {
+          "id": "wall_bottom",
+          "y": 0,
+          "x1": 0,
+          "x2": 600
+        }
+      ],
+      "zones": [
+        {
+          "id": "zone_A",
+          "x1": 50,
+          "y1": 300,
+          "x2": 250,
+          "y2": 490
+        },
+        {
+          "id": "zone_B",
+          "x1": 350,
+          "y1": 200,
+          "x2": 550,
+          "y2": 420
+        }
+      ],
+      "bins": [
+        {
+          "id": "bin_left",
+          "x1": 0,
+          "x2": 200,
+          "y1": 0,
+          "y2": 15
+        },
+        {
+          "id": "bin_center",
+          "x1": 200,
+          "x2": 400,
+          "y1": 0,
+          "y2": 15
+        },
+        {
+          "id": "bin_right",
+          "x1": 400,
+          "x2": 600,
+          "y1": 0,
+          "y2": 15
+        }
+      ],
+      "targets": [
+        {
+          "id": "target_A",
+          "x": 300,
+          "y": 250,
+          "radius": 25
+        }
+      ]
+    },
+    "hidden_rules": [
+      {
+        "type": "gravity_zone",
+        "zone_id": "zone_A",
+        "value": "right"
+      },
+      {
+        "type": "drag_zone",
+        "zone_id": "zone_B",
+        "value": "high"
+      }
+    ],
+    "observations": [
+      {
+        "object_type": "light",
+        "start": [
+          153.8,
+          342.79
+        ],
+        "velocity": [
+          70.89,
+          -161.14
+        ],
+        "event_trace": [
+          {
+            "t": 0.27,
+            "event": "zone_exit",
+            "zone": "zone_A"
+          },
+          {
+            "t": 1.95,
+            "event": "bin_land",
+            "bin": "bin_center"
+          },
+          {
+            "t": 2.04,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 3.76,
+            "event": "zone_enter",
+            "zone": "zone_B"
+          },
+          {
+            "t": 4.16,
+            "event": "stop"
+          }
+        ],
+        "final_region": "zone_B",
+        "escape": false
+      },
+      {
+        "object_type": "medium",
+        "start": [
+          103.55,
+          422.42
+        ],
+        "velocity": [
+          -184.87,
+          -161.6
+        ],
+        "event_trace": [
+          {
+            "t": 0.3,
+            "event": "zone_exit",
+            "zone": "zone_A"
+          },
+          {
+            "t": 0.57,
+            "event": "wall_hit",
+            "wall": "wall_left"
+          },
+          {
+            "t": 2.39,
+            "event": "bin_land",
+            "bin": "bin_center"
+          },
+          {
+            "t": 2.48,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.15,
+            "event": "zone_enter",
+            "zone": "zone_B"
+          }
+        ],
+        "final_region": "zone_B",
+        "escape": false
+      },
+      {
+        "object_type": "medium",
+        "start": [
+          103.09,
+          295.73
+        ],
+        "velocity": [
+          143.26,
+          -17.6
+        ],
+        "event_trace": [
+          {
+            "t": 1.25,
+            "event": "target_hit",
+            "target": "target_A"
+          },
+          {
+            "t": 1.73,
+            "event": "zone_enter",
+            "zone": "zone_B"
+          }
+        ],
+        "final_region": "zone_B",
+        "escape": false
+      }
+    ],
+    "scenarios": [
+      {
+        "scenario_id": "scenario_0",
+        "object_type": "medium",
+        "start_x": 195.35,
+        "start_y": 314.39,
+        "velocity_x": -105.24,
+        "velocity_y": -194.16,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_1",
+        "object_type": "heavy",
+        "start_x": 503.37,
+        "start_y": 273.05,
+        "velocity_x": 0.95,
+        "velocity_y": -127.88,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_2",
+        "object_type": "light",
+        "start_x": 285.32,
+        "start_y": 359.05,
+        "velocity_x": 17.91,
+        "velocity_y": -152.53,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_3",
+        "object_type": "light",
+        "start_x": 161.43,
+        "start_y": 273.8,
+        "velocity_x": -18.43,
+        "velocity_y": -91.96,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_4",
+        "object_type": "light",
+        "start_x": 543.02,
+        "start_y": 375.94,
+        "velocity_x": -13.27,
+        "velocity_y": -158.3,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      }
+    ],
+    "gold": {
+      "scenario_0": {
+        "landing_bin": "bin_left",
+        "first_collision": "wall_bottom",
+        "target_hit": false,
+        "final_region": "zone_B",
+        "escape": false
+      },
+      "scenario_1": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_B",
+        "escape": false
+      },
+      "scenario_2": {
+        "landing_bin": "bin_center",
+        "first_collision": "wall_bottom",
+        "target_hit": true,
+        "final_region": "zone_B",
+        "escape": false
+      },
+      "scenario_3": {
+        "landing_bin": "bin_left",
+        "first_collision": "wall_bottom",
+        "target_hit": false,
+        "final_region": "open",
+        "escape": false
+      },
+      "scenario_4": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_B",
+        "escape": false
+      }
+    }
+  },
+  {
+    "task_id": "task_8025_medium",
+    "difficulty": "medium",
+    "seed": 8025,
+    "world": {
+      "world": {
+        "width": 600,
+        "height": 500,
+        "default_gravity": [
+          0.0,
+          -9.8
+        ],
+        "default_restitution": 0.7,
+        "timestep": 0.01,
+        "max_steps": 800
+      },
+      "object_types": {
+        "light": {
+          "mass": 1.0,
+          "radius": 8
+        },
+        "medium": {
+          "mass": 3.0,
+          "radius": 10
+        },
+        "heavy": {
+          "mass": 8.0,
+          "radius": 13
+        }
+      },
+      "walls": [
+        {
+          "id": "wall_left",
+          "x": 0,
+          "y1": 0,
+          "y2": 500
+        },
+        {
+          "id": "wall_right",
+          "x": 600,
+          "y1": 0,
+          "y2": 500
+        },
+        {
+          "id": "wall_top",
+          "y": 500,
+          "x1": 0,
+          "x2": 600
+        },
+        {
+          "id": "wall_bottom",
+          "y": 0,
+          "x1": 0,
+          "x2": 600
+        }
+      ],
+      "zones": [
+        {
+          "id": "zone_A",
+          "x1": 50,
+          "y1": 300,
+          "x2": 250,
+          "y2": 490
+        },
+        {
+          "id": "zone_B",
+          "x1": 350,
+          "y1": 200,
+          "x2": 550,
+          "y2": 420
+        }
+      ],
+      "bins": [
+        {
+          "id": "bin_left",
+          "x1": 0,
+          "x2": 200,
+          "y1": 0,
+          "y2": 15
+        },
+        {
+          "id": "bin_center",
+          "x1": 200,
+          "x2": 400,
+          "y1": 0,
+          "y2": 15
+        },
+        {
+          "id": "bin_right",
+          "x1": 400,
+          "x2": 600,
+          "y1": 0,
+          "y2": 15
+        }
+      ],
+      "targets": [
+        {
+          "id": "target_A",
+          "x": 300,
+          "y": 250,
+          "radius": 25
+        }
+      ]
+    },
+    "hidden_rules": [
+      {
+        "type": "drag_zone",
+        "zone_id": "zone_B",
+        "value": "high"
+      },
+      {
+        "type": "gravity_zone",
+        "zone_id": "zone_A",
+        "value": "reversed"
+      }
+    ],
+    "observations": [
+      {
+        "object_type": "light",
+        "start": [
+          173.52,
+          404.88
+        ],
+        "velocity": [
+          -135.9,
+          -156.76
+        ],
+        "event_trace": [
+          {
+            "t": 0.69,
+            "event": "zone_exit",
+            "zone": "zone_A"
+          },
+          {
+            "t": 1.28,
+            "event": "wall_hit",
+            "wall": "wall_left"
+          },
+          {
+            "t": 2.48,
+            "event": "bin_land",
+            "bin": "bin_left"
+          },
+          {
+            "t": 2.57,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.96,
+            "event": "zone_enter",
+            "zone": "zone_B"
+          }
+        ],
+        "final_region": "zone_B",
+        "escape": false
+      },
+      {
+        "object_type": "heavy",
+        "start": [
+          176.42,
+          274.75
+        ],
+        "velocity": [
+          -129.06,
+          -84.54
+        ],
+        "event_trace": [
+          {
+            "t": 1.37,
+            "event": "wall_hit",
+            "wall": "wall_left"
+          },
+          {
+            "t": 2.67,
+            "event": "bin_land",
+            "bin": "bin_left"
+          },
+          {
+            "t": 2.8,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.99,
+            "event": "zone_enter",
+            "zone": "zone_B"
+          }
+        ],
+        "final_region": "zone_B",
+        "escape": false
+      },
+      {
+        "object_type": "heavy",
+        "start": [
+          196.52,
+          249.91
+        ],
+        "velocity": [
+          -149.67,
+          -21.35
+        ],
+        "event_trace": [
+          {
+            "t": 1.32,
+            "event": "wall_hit",
+            "wall": "wall_left"
+          },
+          {
+            "t": 5.08,
+            "event": "bin_land",
+            "bin": "bin_center"
+          },
+          {
+            "t": 5.29,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.05,
+            "event": "wall_hit",
+            "wall": "wall_right"
+          }
+        ],
+        "final_region": "open",
+        "escape": false
+      }
+    ],
+    "scenarios": [
+      {
+        "scenario_id": "scenario_0",
+        "object_type": "heavy",
+        "start_x": 477.25,
+        "start_y": 371.95,
+        "velocity_x": 13.58,
+        "velocity_y": -82.89,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_1",
+        "object_type": "medium",
+        "start_x": 171.28,
+        "start_y": 379.18,
+        "velocity_x": 181.76,
+        "velocity_y": 46.79,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_2",
+        "object_type": "heavy",
+        "start_x": 216.51,
+        "start_y": 246.56,
+        "velocity_x": 217.12,
+        "velocity_y": -39.26,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_3",
+        "object_type": "medium",
+        "start_x": 344.99,
+        "start_y": 370.24,
+        "velocity_x": -52.53,
+        "velocity_y": -94.89,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_4",
+        "object_type": "medium",
+        "start_x": 488.71,
+        "start_y": 351.07,
+        "velocity_x": 253.27,
+        "velocity_y": 5.05,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      }
+    ],
+    "gold": {
+      "scenario_0": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_B",
+        "escape": false
+      },
+      "scenario_1": {
+        "landing_bin": null,
+        "first_collision": "wall_right",
+        "target_hit": false,
+        "final_region": "zone_A",
+        "escape": false
+      },
+      "scenario_2": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": true,
+        "final_region": "zone_B",
+        "escape": false
+      },
+      "scenario_3": {
+        "landing_bin": "bin_left",
+        "first_collision": "wall_bottom",
+        "target_hit": true,
+        "final_region": "zone_A",
+        "escape": false
+      },
+      "scenario_4": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_B",
+        "escape": false
+      }
+    }
+  },
+  {
+    "task_id": "task_8012_hard",
+    "difficulty": "hard",
+    "seed": 8012,
+    "world": {
+      "world": {
+        "width": 600,
+        "height": 500,
+        "default_gravity": [
+          0.0,
+          -9.8
+        ],
+        "default_restitution": 0.7,
+        "timestep": 0.01,
+        "max_steps": 800
+      },
+      "object_types": {
+        "light": {
+          "mass": 1.0,
+          "radius": 8
+        },
+        "medium": {
+          "mass": 3.0,
+          "radius": 10
+        },
+        "heavy": {
+          "mass": 8.0,
+          "radius": 13
+        }
+      },
+      "walls": [
+        {
+          "id": "wall_left",
+          "x": 0,
+          "y1": 0,
+          "y2": 500
+        },
+        {
+          "id": "wall_right",
+          "x": 600,
+          "y1": 0,
+          "y2": 500
+        },
+        {
+          "id": "wall_top",
+          "y": 500,
+          "x1": 0,
+          "x2": 600
+        },
+        {
+          "id": "wall_bottom",
+          "y": 0,
+          "x1": 0,
+          "x2": 600
+        }
+      ],
+      "zones": [
+        {
+          "id": "zone_A",
+          "x1": 50,
+          "y1": 300,
+          "x2": 250,
+          "y2": 490
+        },
+        {
+          "id": "zone_B",
+          "x1": 350,
+          "y1": 200,
+          "x2": 550,
+          "y2": 420
+        }
+      ],
+      "bins": [
+        {
+          "id": "bin_left",
+          "x1": 0,
+          "x2": 200,
+          "y1": 0,
+          "y2": 15
+        },
+        {
+          "id": "bin_center",
+          "x1": 200,
+          "x2": 400,
+          "y1": 0,
+          "y2": 15
+        },
+        {
+          "id": "bin_right",
+          "x1": 400,
+          "x2": 600,
+          "y1": 0,
+          "y2": 15
+        }
+      ],
+      "targets": [
+        {
+          "id": "target_A",
+          "x": 300,
+          "y": 250,
+          "radius": 25
+        }
+      ]
+    },
+    "hidden_rules": [
+      {
+        "type": "drag_zone",
+        "zone_id": "zone_A",
+        "value": "medium"
+      },
+      {
+        "type": "surface_restitution",
+        "wall_id": "wall_top",
+        "value": "sticky"
+      },
+      {
+        "type": "gravity_zone",
+        "zone_id": "zone_B",
+        "value": "left"
+      }
+    ],
+    "observations": [
+      {
+        "object_type": "light",
+        "start": [
+          216.33,
+          347.28
+        ],
+        "velocity": [
+          241.49,
+          -162.87
+        ],
+        "event_trace": [
+          {
+            "t": 0.26,
+            "event": "zone_exit",
+            "zone": "zone_A"
+          },
+          {
+            "t": 1.83,
+            "event": "zone_enter",
+            "zone": "zone_B"
+          },
+          {
+            "t": 2.55,
+            "event": "zone_exit",
+            "zone": "zone_B"
+          },
+          {
+            "t": 5.11,
+            "event": "bin_land",
+            "bin": "bin_right"
+          },
+          {
+            "t": 5.29,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.21,
+            "event": "wall_hit",
+            "wall": "wall_right"
+          }
+        ],
+        "final_region": "open",
+        "escape": false
+      },
+      {
+        "object_type": "heavy",
+        "start": [
+          382.92,
+          375.33
+        ],
+        "velocity": [
+          -165.53,
+          -114.6
+        ],
+        "event_trace": [
+          {
+            "t": 0.2,
+            "event": "zone_exit",
+            "zone": "zone_B"
+          },
+          {
+            "t": 2.29,
+            "event": "wall_hit",
+            "wall": "wall_left"
+          },
+          {
+            "t": 2.85,
+            "event": "bin_land",
+            "bin": "bin_left"
+          },
+          {
+            "t": 2.96,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.28,
+            "event": "zone_enter",
+            "zone": "zone_B"
+          },
+          {
+            "t": 7.13,
+            "event": "zone_exit",
+            "zone": "zone_B"
+          },
+          {
+            "t": 7.63,
+            "event": "wall_hit",
+            "wall": "wall_right"
+          }
+        ],
+        "final_region": "open",
+        "escape": false
+      },
+      {
+        "object_type": "heavy",
+        "start": [
+          57.5,
+          287.44
+        ],
+        "velocity": [
+          -184.73,
+          -99.92
+        ],
+        "event_trace": [
+          {
+            "t": 0.32,
+            "event": "wall_hit",
+            "wall": "wall_left"
+          },
+          {
+            "t": 2.44,
+            "event": "bin_land",
+            "bin": "bin_center"
+          },
+          {
+            "t": 2.56,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.96,
+            "event": "wall_hit",
+            "wall": "wall_right"
+          },
+          {
+            "t": 5.52,
+            "event": "zone_enter",
+            "zone": "zone_B"
+          },
+          {
+            "t": 7.51,
+            "event": "zone_exit",
+            "zone": "zone_B"
+          }
+        ],
+        "final_region": "open",
+        "escape": false
+      }
+    ],
+    "scenarios": [
+      {
+        "scenario_id": "scenario_0",
+        "object_type": "light",
+        "start_x": 76.01,
+        "start_y": 384.75,
+        "velocity_x": -66.96,
+        "velocity_y": -43.32,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_1",
+        "object_type": "light",
+        "start_x": 484.48,
+        "start_y": 279.39,
+        "velocity_x": 262.33,
+        "velocity_y": -144.17,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_2",
+        "object_type": "medium",
+        "start_x": 114.78,
+        "start_y": 409.53,
+        "velocity_x": 159.05,
+        "velocity_y": 23.05,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_3",
+        "object_type": "light",
+        "start_x": 335.71,
+        "start_y": 349.27,
+        "velocity_x": -7.79,
+        "velocity_y": -103.41,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_4",
+        "object_type": "heavy",
+        "start_x": 225.81,
+        "start_y": 412.96,
+        "velocity_x": -103.9,
+        "velocity_y": -6.75,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      }
+    ],
+    "gold": {
+      "scenario_0": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_A",
+        "escape": false
+      },
+      "scenario_1": {
+        "landing_bin": "bin_center",
+        "first_collision": "wall_right",
+        "target_hit": false,
+        "final_region": "zone_A",
+        "escape": false
+      },
+      "scenario_2": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_A",
+        "escape": false
+      },
+      "scenario_3": {
+        "landing_bin": "bin_center",
+        "first_collision": "wall_bottom",
+        "target_hit": true,
+        "final_region": "open",
+        "escape": false
+      },
+      "scenario_4": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_A",
+        "escape": false
+      }
+    }
+  },
+  {
+    "task_id": "task_8013_hard",
+    "difficulty": "hard",
+    "seed": 8013,
+    "world": {
+      "world": {
+        "width": 600,
+        "height": 500,
+        "default_gravity": [
+          0.0,
+          -9.8
+        ],
+        "default_restitution": 0.7,
+        "timestep": 0.01,
+        "max_steps": 800
+      },
+      "object_types": {
+        "light": {
+          "mass": 1.0,
+          "radius": 8
+        },
+        "medium": {
+          "mass": 3.0,
+          "radius": 10
+        },
+        "heavy": {
+          "mass": 8.0,
+          "radius": 13
+        }
+      },
+      "walls": [
+        {
+          "id": "wall_left",
+          "x": 0,
+          "y1": 0,
+          "y2": 500
+        },
+        {
+          "id": "wall_right",
+          "x": 600,
+          "y1": 0,
+          "y2": 500
+        },
+        {
+          "id": "wall_top",
+          "y": 500,
+          "x1": 0,
+          "x2": 600
+        },
+        {
+          "id": "wall_bottom",
+          "y": 0,
+          "x1": 0,
+          "x2": 600
+        }
+      ],
+      "zones": [
+        {
+          "id": "zone_A",
+          "x1": 50,
+          "y1": 300,
+          "x2": 250,
+          "y2": 490
+        },
+        {
+          "id": "zone_B",
+          "x1": 350,
+          "y1": 200,
+          "x2": 550,
+          "y2": 420
+        }
+      ],
+      "bins": [
+        {
+          "id": "bin_left",
+          "x1": 0,
+          "x2": 200,
+          "y1": 0,
+          "y2": 15
+        },
+        {
+          "id": "bin_center",
+          "x1": 200,
+          "x2": 400,
+          "y1": 0,
+          "y2": 15
+        },
+        {
+          "id": "bin_right",
+          "x1": 400,
+          "x2": 600,
+          "y1": 0,
+          "y2": 15
+        }
+      ],
+      "targets": [
+        {
+          "id": "target_A",
+          "x": 300,
+          "y": 250,
+          "radius": 25
+        }
+      ]
+    },
+    "hidden_rules": [
+      {
+        "type": "drag_zone",
+        "zone_id": "zone_B",
+        "value": "medium"
+      },
+      {
+        "type": "surface_restitution",
+        "wall_id": "wall_bottom",
+        "value": "sticky"
+      },
+      {
+        "type": "gravity_zone",
+        "zone_id": "zone_A",
+        "value": "left"
+      }
+    ],
+    "observations": [
+      {
+        "object_type": "medium",
+        "start": [
+          92.98,
+          424.95
+        ],
+        "velocity": [
+          143.09,
+          -162.13
+        ],
+        "event_trace": [
+          {
+            "t": 0.78,
+            "event": "zone_exit",
+            "zone": "zone_A"
+          },
+          {
+            "t": 2.45,
+            "event": "bin_land",
+            "bin": "bin_right"
+          },
+          {
+            "t": 2.53,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 3.73,
+            "event": "wall_hit",
+            "wall": "wall_right"
+          },
+          {
+            "t": 4.35,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.44,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.45,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.46,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.47,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.48,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.49,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.5,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.51,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.52,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.53,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.54,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.55,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.56,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.57,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.58,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.59,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.6,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.61,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.62,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.63,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.64,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.65,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.66,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.67,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.68,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.69,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.7,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.71,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.72,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.73,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.74,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.75,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.76,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.77,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.78,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.79,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.8,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.81,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.82,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.83,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.84,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.85,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.86,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.87,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.88,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.89,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.9,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.91,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.92,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.93,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.94,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.95,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.96,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.97,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.98,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.99,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.0,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.01,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.02,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.03,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.04,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.05,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.06,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.07,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.08,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.09,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.1,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.11,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.12,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.13,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.14,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.15,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.16,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.17,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.18,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.19,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.2,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.21,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.22,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.23,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.24,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.25,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.26,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.27,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.28,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.29,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.3,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.31,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.32,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.33,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.34,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.35,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.36,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.37,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.38,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.39,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.4,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.41,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.42,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.43,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.44,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.45,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.46,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.47,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.48,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.49,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.5,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.51,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.52,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.53,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.54,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.55,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.56,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.57,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.58,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.59,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.6,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.61,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.62,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.63,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.64,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.65,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.66,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.67,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.68,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.69,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.7,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.71,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.72,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.73,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.74,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.75,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.76,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.77,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.78,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.79,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.8,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.81,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.82,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.83,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.84,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.85,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.86,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.87,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.88,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.89,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.9,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.91,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.92,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.93,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.94,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.95,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.96,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.97,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.98,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.99,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.0,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.01,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.02,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.03,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.04,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.05,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.06,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.07,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.08,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.09,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.1,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.11,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.12,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.13,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.14,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.15,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.16,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.17,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.18,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.19,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.2,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.21,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.22,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.23,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.24,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.25,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.26,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.27,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.28,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.29,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.3,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.31,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.32,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.33,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.34,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.35,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.36,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.37,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.38,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.39,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.4,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.41,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.42,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.43,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.44,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.45,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.46,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.47,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.48,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.49,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.5,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.51,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.52,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.53,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.54,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.55,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.56,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.57,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.58,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.59,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.6,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.61,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.62,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.63,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.64,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.65,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.66,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.67,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.68,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.69,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.7,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.71,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.72,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.73,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.74,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.75,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.76,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.77,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.78,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.79,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.8,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.81,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.82,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.83,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.84,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.85,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.86,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.87,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.88,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.89,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.9,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.91,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.92,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.93,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.94,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.95,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.96,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.97,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.98,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.99,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.0,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.01,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.02,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.03,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.04,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.05,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.06,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.07,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.08,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.09,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.1,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.11,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.12,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.13,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.14,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.15,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.16,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.17,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.18,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.19,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.2,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.21,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.22,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.23,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.24,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.25,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.26,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.27,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.28,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.29,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.3,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.31,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.32,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.33,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.34,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.35,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.36,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.37,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.38,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.39,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.4,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.41,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.42,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.43,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.44,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.45,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.46,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.47,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.48,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.49,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.5,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.51,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.52,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.53,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.54,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.55,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.56,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.57,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.58,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.59,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.6,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.61,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.62,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.63,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.64,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.65,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.66,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.67,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.68,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.69,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.7,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.71,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.72,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.73,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.74,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.75,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.76,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.77,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.78,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.79,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.8,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.81,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.82,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.83,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.84,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.85,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.86,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.87,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.88,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.89,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.9,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.91,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.92,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.93,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.94,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.95,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.96,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.97,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.98,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 7.99,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 8.0,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          }
+        ],
+        "final_region": "open",
+        "escape": false
+      },
+      {
+        "object_type": "light",
+        "start": [
+          382.14,
+          245.07
+        ],
+        "velocity": [
+          -224.3,
+          -129.4
+        ],
+        "event_trace": [
+          {
+            "t": 0.28,
+            "event": "zone_exit",
+            "zone": "zone_B"
+          },
+          {
+            "t": 4.34,
+            "event": "bin_land",
+            "bin": "bin_left"
+          },
+          {
+            "t": 4.54,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.29,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.32,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.33,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.34,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.35,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.36,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.37,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.38,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.39,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.4,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.41,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.42,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.43,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.44,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.45,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.46,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.47,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.48,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.49,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.5,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.51,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.52,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.53,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.54,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.55,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.56,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.57,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.58,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.59,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.6,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.61,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.62,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.63,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.64,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.65,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.66,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.67,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.68,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.69,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.7,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.71,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.72,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.73,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.74,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.75,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.76,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.77,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.78,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.79,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.8,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.81,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.82,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.83,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.84,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.85,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.86,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.87,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.88,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.89,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.9,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.91,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.92,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.93,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.94,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.95,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.96,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.97,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.98,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 5.99,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.0,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.01,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.02,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.03,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.04,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.05,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.06,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.07,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.08,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.09,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.1,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.11,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.12,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.13,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.14,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.15,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.16,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.17,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.18,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.19,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.2,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.21,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.22,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.23,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.24,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.25,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.26,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.27,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.28,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.29,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.3,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.31,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.32,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.33,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.34,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.35,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.36,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.37,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.38,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.39,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.4,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.41,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.42,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.43,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.44,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.45,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.46,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.47,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.48,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.49,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.5,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.51,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.52,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.53,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.54,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.55,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.56,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.57,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.58,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.59,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.6,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.61,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.62,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.63,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.64,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.65,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.66,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.67,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.68,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.69,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.7,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.71,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.72,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.73,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.74,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.75,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.76,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.77,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.78,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.79,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.8,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.81,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.82,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.83,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.84,
+            "event": "escape"
+          }
+        ],
+        "final_region": "open",
+        "escape": true
+      },
+      {
+        "object_type": "light",
+        "start": [
+          241.38,
+          301.19
+        ],
+        "velocity": [
+          208.44,
+          -117.64
+        ],
+        "event_trace": [
+          {
+            "t": 0.02,
+            "event": "zone_exit",
+            "zone": "zone_A"
+          },
+          {
+            "t": 0.24,
+            "event": "target_hit",
+            "target": "target_A"
+          },
+          {
+            "t": 0.53,
+            "event": "zone_enter",
+            "zone": "zone_B"
+          }
+        ],
+        "final_region": "zone_B",
+        "escape": false
+      }
+    ],
+    "scenarios": [
+      {
+        "scenario_id": "scenario_0",
+        "object_type": "light",
+        "start_x": 137.62,
+        "start_y": 427.91,
+        "velocity_x": 3.88,
+        "velocity_y": -101.73,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_1",
+        "object_type": "medium",
+        "start_x": 214.36,
+        "start_y": 387.06,
+        "velocity_x": 194.38,
+        "velocity_y": -40.99,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_2",
+        "object_type": "light",
+        "start_x": 405.16,
+        "start_y": 428.33,
+        "velocity_x": 54.68,
+        "velocity_y": -132.53,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_3",
+        "object_type": "medium",
+        "start_x": 307.33,
+        "start_y": 378.11,
+        "velocity_x": -19.1,
+        "velocity_y": -110.7,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_4",
+        "object_type": "medium",
+        "start_x": 257.7,
+        "start_y": 318.89,
+        "velocity_x": 57.91,
+        "velocity_y": -16.14,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      }
+    ],
+    "gold": {
+      "scenario_0": {
+        "landing_bin": "bin_left",
+        "first_collision": "wall_bottom",
+        "target_hit": false,
+        "final_region": "open",
+        "escape": false
+      },
+      "scenario_1": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_B",
+        "escape": false
+      },
+      "scenario_2": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_B",
+        "escape": false
+      },
+      "scenario_3": {
+        "landing_bin": "bin_center",
+        "first_collision": "wall_bottom",
+        "target_hit": true,
+        "final_region": "open",
+        "escape": false
+      },
+      "scenario_4": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_B",
+        "escape": false
+      }
+    }
+  },
+  {
+    "task_id": "task_8015_hard",
+    "difficulty": "hard",
+    "seed": 8015,
+    "world": {
+      "world": {
+        "width": 600,
+        "height": 500,
+        "default_gravity": [
+          0.0,
+          -9.8
+        ],
+        "default_restitution": 0.7,
+        "timestep": 0.01,
+        "max_steps": 800
+      },
+      "object_types": {
+        "light": {
+          "mass": 1.0,
+          "radius": 8
+        },
+        "medium": {
+          "mass": 3.0,
+          "radius": 10
+        },
+        "heavy": {
+          "mass": 8.0,
+          "radius": 13
+        }
+      },
+      "walls": [
+        {
+          "id": "wall_left",
+          "x": 0,
+          "y1": 0,
+          "y2": 500
+        },
+        {
+          "id": "wall_right",
+          "x": 600,
+          "y1": 0,
+          "y2": 500
+        },
+        {
+          "id": "wall_top",
+          "y": 500,
+          "x1": 0,
+          "x2": 600
+        },
+        {
+          "id": "wall_bottom",
+          "y": 0,
+          "x1": 0,
+          "x2": 600
+        }
+      ],
+      "zones": [
+        {
+          "id": "zone_A",
+          "x1": 50,
+          "y1": 300,
+          "x2": 250,
+          "y2": 490
+        },
+        {
+          "id": "zone_B",
+          "x1": 350,
+          "y1": 200,
+          "x2": 550,
+          "y2": 420
+        }
+      ],
+      "bins": [
+        {
+          "id": "bin_left",
+          "x1": 0,
+          "x2": 200,
+          "y1": 0,
+          "y2": 15
+        },
+        {
+          "id": "bin_center",
+          "x1": 200,
+          "x2": 400,
+          "y1": 0,
+          "y2": 15
+        },
+        {
+          "id": "bin_right",
+          "x1": 400,
+          "x2": 600,
+          "y1": 0,
+          "y2": 15
+        }
+      ],
+      "targets": [
+        {
+          "id": "target_A",
+          "x": 300,
+          "y": 250,
+          "radius": 25
+        }
+      ]
+    },
+    "hidden_rules": [
+      {
+        "type": "surface_restitution",
+        "wall_id": "wall_left",
+        "value": "sticky"
+      },
+      {
+        "type": "drag_zone",
+        "zone_id": "zone_A",
+        "value": "high"
+      },
+      {
+        "type": "gravity_zone",
+        "zone_id": "zone_B",
+        "value": "right"
+      }
+    ],
+    "observations": [
+      {
+        "object_type": "light",
+        "start": [
+          530.9,
+          268.98
+        ],
+        "velocity": [
+          -12.92,
+          -127.1
+        ],
+        "event_trace": [
+          {
+            "t": 0.55,
+            "event": "zone_exit",
+            "zone": "zone_B"
+          },
+          {
+            "t": 1.93,
+            "event": "bin_land",
+            "bin": "bin_right"
+          },
+          {
+            "t": 2.04,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.32,
+            "event": "zone_enter",
+            "zone": "zone_B"
+          },
+          {
+            "t": 7.18,
+            "event": "zone_exit",
+            "zone": "zone_B"
+          }
+        ],
+        "final_region": "open",
+        "escape": false
+      },
+      {
+        "object_type": "heavy",
+        "start": [
+          454.85,
+          287.98
+        ],
+        "velocity": [
+          -86.31,
+          -167.75
+        ],
+        "event_trace": [
+          {
+            "t": 0.53,
+            "event": "zone_exit",
+            "zone": "zone_B"
+          },
+          {
+            "t": 1.6,
+            "event": "bin_land",
+            "bin": "bin_center"
+          },
+          {
+            "t": 1.68,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.36,
+            "event": "zone_enter",
+            "zone": "zone_A"
+          },
+          {
+            "t": 4.77,
+            "event": "stop"
+          }
+        ],
+        "final_region": "zone_A",
+        "escape": false
+      },
+      {
+        "object_type": "medium",
+        "start": [
+          349.12,
+          402.83
+        ],
+        "velocity": [
+          -40.84,
+          -89.02
+        ],
+        "event_trace": [
+          {
+            "t": 1.35,
+            "event": "target_hit",
+            "target": "target_A"
+          },
+          {
+            "t": 3.63,
+            "event": "bin_land",
+            "bin": "bin_center"
+          },
+          {
+            "t": 3.75,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          }
+        ],
+        "final_region": "open",
+        "escape": false
+      }
+    ],
+    "scenarios": [
+      {
+        "scenario_id": "scenario_0",
+        "object_type": "light",
+        "start_x": 200.14,
+        "start_y": 446.35,
+        "velocity_x": -190.62,
+        "velocity_y": 6.24,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_1",
+        "object_type": "heavy",
+        "start_x": 104.96,
+        "start_y": 406.58,
+        "velocity_x": -271.6,
+        "velocity_y": -38.86,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_2",
+        "object_type": "heavy",
+        "start_x": 406.86,
+        "start_y": 206.26,
+        "velocity_x": 118.61,
+        "velocity_y": -197.65,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_3",
+        "object_type": "medium",
+        "start_x": 342.69,
+        "start_y": 433.53,
+        "velocity_x": -50.54,
+        "velocity_y": -153.9,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_4",
+        "object_type": "heavy",
+        "start_x": 301.09,
+        "start_y": 268.8,
+        "velocity_x": 261.38,
+        "velocity_y": -198.46,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      }
+    ],
+    "gold": {
+      "scenario_0": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_A",
+        "escape": false
+      },
+      "scenario_1": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_A",
+        "escape": false
+      },
+      "scenario_2": {
+        "landing_bin": "bin_right",
+        "first_collision": "wall_bottom",
+        "target_hit": false,
+        "final_region": "zone_A",
+        "escape": false
+      },
+      "scenario_3": {
+        "landing_bin": "bin_center",
+        "first_collision": "wall_bottom",
+        "target_hit": true,
+        "final_region": "zone_A",
+        "escape": false
+      },
+      "scenario_4": {
+        "landing_bin": "bin_right",
+        "first_collision": "wall_right",
+        "target_hit": true,
+        "final_region": "zone_A",
+        "escape": false
+      }
+    }
+  },
+  {
+    "task_id": "task_8018_hard",
+    "difficulty": "hard",
+    "seed": 8018,
+    "world": {
+      "world": {
+        "width": 600,
+        "height": 500,
+        "default_gravity": [
+          0.0,
+          -9.8
+        ],
+        "default_restitution": 0.7,
+        "timestep": 0.01,
+        "max_steps": 800
+      },
+      "object_types": {
+        "light": {
+          "mass": 1.0,
+          "radius": 8
+        },
+        "medium": {
+          "mass": 3.0,
+          "radius": 10
+        },
+        "heavy": {
+          "mass": 8.0,
+          "radius": 13
+        }
+      },
+      "walls": [
+        {
+          "id": "wall_left",
+          "x": 0,
+          "y1": 0,
+          "y2": 500
+        },
+        {
+          "id": "wall_right",
+          "x": 600,
+          "y1": 0,
+          "y2": 500
+        },
+        {
+          "id": "wall_top",
+          "y": 500,
+          "x1": 0,
+          "x2": 600
+        },
+        {
+          "id": "wall_bottom",
+          "y": 0,
+          "x1": 0,
+          "x2": 600
+        }
+      ],
+      "zones": [
+        {
+          "id": "zone_A",
+          "x1": 50,
+          "y1": 300,
+          "x2": 250,
+          "y2": 490
+        },
+        {
+          "id": "zone_B",
+          "x1": 350,
+          "y1": 200,
+          "x2": 550,
+          "y2": 420
+        }
+      ],
+      "bins": [
+        {
+          "id": "bin_left",
+          "x1": 0,
+          "x2": 200,
+          "y1": 0,
+          "y2": 15
+        },
+        {
+          "id": "bin_center",
+          "x1": 200,
+          "x2": 400,
+          "y1": 0,
+          "y2": 15
+        },
+        {
+          "id": "bin_right",
+          "x1": 400,
+          "x2": 600,
+          "y1": 0,
+          "y2": 15
+        }
+      ],
+      "targets": [
+        {
+          "id": "target_A",
+          "x": 300,
+          "y": 250,
+          "radius": 25
+        }
+      ]
+    },
+    "hidden_rules": [
+      {
+        "type": "surface_restitution",
+        "wall_id": "wall_left",
+        "value": "sticky"
+      },
+      {
+        "type": "drag_zone",
+        "zone_id": "zone_A",
+        "value": "medium"
+      },
+      {
+        "type": "gravity_zone",
+        "zone_id": "zone_B",
+        "value": "reversed"
+      }
+    ],
+    "observations": [
+      {
+        "object_type": "heavy",
+        "start": [
+          80.31,
+          415.78
+        ],
+        "velocity": [
+          -237.61,
+          -14.98
+        ],
+        "event_trace": [
+          {
+            "t": 0.22,
+            "event": "zone_exit",
+            "zone": "zone_A"
+          },
+          {
+            "t": 0.87,
+            "event": "wall_hit",
+            "wall": "wall_left"
+          }
+        ],
+        "final_region": "open",
+        "escape": false
+      },
+      {
+        "object_type": "heavy",
+        "start": [
+          392.4,
+          341.19
+        ],
+        "velocity": [
+          221.87,
+          -55.99
+        ],
+        "event_trace": [
+          {
+            "t": 0.72,
+            "event": "zone_exit",
+            "zone": "zone_B"
+          },
+          {
+            "t": 0.94,
+            "event": "wall_hit",
+            "wall": "wall_right"
+          },
+          {
+            "t": 1.27,
+            "event": "zone_enter",
+            "zone": "zone_B"
+          },
+          {
+            "t": 2.55,
+            "event": "zone_exit",
+            "zone": "zone_B"
+          },
+          {
+            "t": 4.81,
+            "event": "wall_hit",
+            "wall": "wall_left"
+          },
+          {
+            "t": 5.95,
+            "event": "bin_land",
+            "bin": "bin_left"
+          },
+          {
+            "t": 6.15,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          }
+        ],
+        "final_region": "open",
+        "escape": false
+      },
+      {
+        "object_type": "light",
+        "start": [
+          173.72,
+          274.41
+        ],
+        "velocity": [
+          -21.56,
+          -199.28
+        ],
+        "event_trace": [
+          {
+            "t": 1.27,
+            "event": "bin_land",
+            "bin": "bin_left"
+          },
+          {
+            "t": 1.34,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 3.52,
+            "event": "zone_enter",
+            "zone": "zone_A"
+          },
+          {
+            "t": 4.32,
+            "event": "stop"
+          }
+        ],
+        "final_region": "zone_A",
+        "escape": false
+      }
+    ],
+    "scenarios": [
+      {
+        "scenario_id": "scenario_0",
+        "object_type": "heavy",
+        "start_x": 544.12,
+        "start_y": 310.31,
+        "velocity_x": 47.81,
+        "velocity_y": 42.71,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_1",
+        "object_type": "medium",
+        "start_x": 312.89,
+        "start_y": 414.21,
+        "velocity_x": -40.0,
+        "velocity_y": -170.93,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_2",
+        "object_type": "medium",
+        "start_x": 387.99,
+        "start_y": 319.62,
+        "velocity_x": 141.56,
+        "velocity_y": 1.34,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_3",
+        "object_type": "heavy",
+        "start_x": 527.85,
+        "start_y": 344.24,
+        "velocity_x": -53.78,
+        "velocity_y": -31.15,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_4",
+        "object_type": "light",
+        "start_x": 329.01,
+        "start_y": 438.98,
+        "velocity_x": -121.2,
+        "velocity_y": -77.5,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      }
+    ],
+    "gold": {
+      "scenario_0": {
+        "landing_bin": null,
+        "first_collision": "wall_right",
+        "target_hit": false,
+        "final_region": "open",
+        "escape": false
+      },
+      "scenario_1": {
+        "landing_bin": "bin_center",
+        "first_collision": "wall_bottom",
+        "target_hit": true,
+        "final_region": "zone_A",
+        "escape": false
+      },
+      "scenario_2": {
+        "landing_bin": null,
+        "first_collision": "wall_right",
+        "target_hit": false,
+        "final_region": "zone_A",
+        "escape": false
+      },
+      "scenario_3": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "open",
+        "escape": false
+      },
+      "scenario_4": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_A",
+        "escape": false
+      }
+    }
+  },
+  {
+    "task_id": "task_8022_hard",
+    "difficulty": "hard",
+    "seed": 8022,
+    "world": {
+      "world": {
+        "width": 600,
+        "height": 500,
+        "default_gravity": [
+          0.0,
+          -9.8
+        ],
+        "default_restitution": 0.7,
+        "timestep": 0.01,
+        "max_steps": 800
+      },
+      "object_types": {
+        "light": {
+          "mass": 1.0,
+          "radius": 8
+        },
+        "medium": {
+          "mass": 3.0,
+          "radius": 10
+        },
+        "heavy": {
+          "mass": 8.0,
+          "radius": 13
+        }
+      },
+      "walls": [
+        {
+          "id": "wall_left",
+          "x": 0,
+          "y1": 0,
+          "y2": 500
+        },
+        {
+          "id": "wall_right",
+          "x": 600,
+          "y1": 0,
+          "y2": 500
+        },
+        {
+          "id": "wall_top",
+          "y": 500,
+          "x1": 0,
+          "x2": 600
+        },
+        {
+          "id": "wall_bottom",
+          "y": 0,
+          "x1": 0,
+          "x2": 600
+        }
+      ],
+      "zones": [
+        {
+          "id": "zone_A",
+          "x1": 50,
+          "y1": 300,
+          "x2": 250,
+          "y2": 490
+        },
+        {
+          "id": "zone_B",
+          "x1": 350,
+          "y1": 200,
+          "x2": 550,
+          "y2": 420
+        }
+      ],
+      "bins": [
+        {
+          "id": "bin_left",
+          "x1": 0,
+          "x2": 200,
+          "y1": 0,
+          "y2": 15
+        },
+        {
+          "id": "bin_center",
+          "x1": 200,
+          "x2": 400,
+          "y1": 0,
+          "y2": 15
+        },
+        {
+          "id": "bin_right",
+          "x1": 400,
+          "x2": 600,
+          "y1": 0,
+          "y2": 15
+        }
+      ],
+      "targets": [
+        {
+          "id": "target_A",
+          "x": 300,
+          "y": 250,
+          "radius": 25
+        }
+      ]
+    },
+    "hidden_rules": [
+      {
+        "type": "drag_zone",
+        "zone_id": "zone_B",
+        "value": "high"
+      },
+      {
+        "type": "gravity_zone",
+        "zone_id": "zone_A",
+        "value": "right"
+      },
+      {
+        "type": "surface_restitution",
+        "wall_id": "wall_right",
+        "value": "sticky"
+      }
+    ],
+    "observations": [
+      {
+        "object_type": "heavy",
+        "start": [
+          137.96,
+          395.39
+        ],
+        "velocity": [
+          -70.13,
+          -185.29
+        ],
+        "event_trace": [
+          {
+            "t": 0.52,
+            "event": "zone_exit",
+            "zone": "zone_A"
+          },
+          {
+            "t": 2.0,
+            "event": "bin_land",
+            "bin": "bin_left"
+          },
+          {
+            "t": 2.07,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 2.11,
+            "event": "wall_hit",
+            "wall": "wall_left"
+          },
+          {
+            "t": 4.4,
+            "event": "zone_enter",
+            "zone": "zone_A"
+          },
+          {
+            "t": 6.02,
+            "event": "zone_exit",
+            "zone": "zone_A"
+          },
+          {
+            "t": 6.11,
+            "event": "wall_hit",
+            "wall": "wall_top"
+          },
+          {
+            "t": 6.24,
+            "event": "zone_enter",
+            "zone": "zone_A"
+          },
+          {
+            "t": 6.95,
+            "event": "zone_exit",
+            "zone": "zone_A"
+          }
+        ],
+        "final_region": "open",
+        "escape": false
+      },
+      {
+        "object_type": "light",
+        "start": [
+          288.4,
+          348.1
+        ],
+        "velocity": [
+          -172.41,
+          -38.61
+        ],
+        "event_trace": [
+          {
+            "t": 0.23,
+            "event": "zone_enter",
+            "zone": "zone_A"
+          },
+          {
+            "t": 1.19,
+            "event": "zone_exit",
+            "zone": "zone_A"
+          },
+          {
+            "t": 1.73,
+            "event": "wall_hit",
+            "wall": "wall_left"
+          },
+          {
+            "t": 5.71,
+            "event": "bin_land",
+            "bin": "bin_right"
+          },
+          {
+            "t": 5.89,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 6.99,
+            "event": "wall_hit",
+            "wall": "wall_right"
+          }
+        ],
+        "final_region": "open",
+        "escape": false
+      },
+      {
+        "object_type": "light",
+        "start": [
+          98.24,
+          426.84
+        ],
+        "velocity": [
+          79.04,
+          -157.26
+        ],
+        "event_trace": [
+          {
+            "t": 0.81,
+            "event": "zone_exit",
+            "zone": "zone_A"
+          },
+          {
+            "t": 2.53,
+            "event": "bin_land",
+            "bin": "bin_center"
+          },
+          {
+            "t": 2.62,
+            "event": "wall_hit",
+            "wall": "wall_bottom"
+          },
+          {
+            "t": 4.38,
+            "event": "zone_enter",
+            "zone": "zone_B"
+          },
+          {
+            "t": 4.79,
+            "event": "stop"
+          }
+        ],
+        "final_region": "zone_B",
+        "escape": false
+      }
+    ],
+    "scenarios": [
+      {
+        "scenario_id": "scenario_0",
+        "object_type": "heavy",
+        "start_x": 502.76,
+        "start_y": 384.82,
+        "velocity_x": 33.09,
+        "velocity_y": -191.54,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_1",
+        "object_type": "light",
+        "start_x": 336.1,
+        "start_y": 316.14,
+        "velocity_x": 47.91,
+        "velocity_y": -100.97,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_2",
+        "object_type": "medium",
+        "start_x": 282.25,
+        "start_y": 363.52,
+        "velocity_x": 15.44,
+        "velocity_y": -122.54,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_3",
+        "object_type": "light",
+        "start_x": 384.79,
+        "start_y": 412.02,
+        "velocity_x": 87.97,
+        "velocity_y": -54.81,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      },
+      {
+        "scenario_id": "scenario_4",
+        "object_type": "heavy",
+        "start_x": 183.15,
+        "start_y": 281.11,
+        "velocity_x": -5.52,
+        "velocity_y": -137.56,
+        "fields_to_predict": [
+          "landing_bin",
+          "first_collision",
+          "target_hit",
+          "final_region"
+        ]
+      }
+    ],
+    "gold": {
+      "scenario_0": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_B",
+        "escape": false
+      },
+      "scenario_1": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_B",
+        "escape": false
+      },
+      "scenario_2": {
+        "landing_bin": "bin_center",
+        "first_collision": "wall_bottom",
+        "target_hit": true,
+        "final_region": "zone_B",
+        "escape": false
+      },
+      "scenario_3": {
+        "landing_bin": null,
+        "first_collision": null,
+        "target_hit": false,
+        "final_region": "zone_B",
+        "escape": false
+      },
+      "scenario_4": {
+        "landing_bin": "bin_left",
+        "first_collision": "wall_bottom",
+        "target_hit": false,
+        "final_region": "zone_A",
+        "escape": false
+      }
+    }
+  }
+]

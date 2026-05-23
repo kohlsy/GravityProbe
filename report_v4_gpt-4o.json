@@ -1,0 +1,57 @@
+{
+  "model": "gpt-4o",
+  "suite": "suite_v4.json",
+  "conditions": {
+    "no_experiments": {
+      "n": 15,
+      "avg_field_accuracy": 0.3567,
+      "per_difficulty": {
+        "easy": 0.37,
+        "medium": 0.34,
+        "hard": 0.36
+      },
+      "per_field": {
+        "landing_bin": 0.24,
+        "first_collision": 0.2267,
+        "target_hit": 0.6133,
+        "final_region": 0.3467
+      },
+      "avg_experiments_used": 0.0,
+      "valid_submissions": 15
+    },
+    "random_experiments": {
+      "n": 15,
+      "avg_field_accuracy": 0.3167,
+      "per_difficulty": {
+        "easy": 0.38,
+        "medium": 0.29,
+        "hard": 0.28
+      },
+      "per_field": {
+        "landing_bin": 0.1733,
+        "first_collision": 0.1733,
+        "target_hit": 0.6133,
+        "final_region": 0.3067
+      },
+      "avg_experiments_used": 0.0,
+      "valid_submissions": 15
+    },
+    "active_experiments": {
+      "n": 15,
+      "avg_field_accuracy": 0.42,
+      "per_difficulty": {
+        "easy": 0.4,
+        "medium": 0.42,
+        "hard": 0.44
+      },
+      "per_field": {
+        "landing_bin": 0.3067,
+        "first_collision": 0.2933,
+        "target_hit": 0.6133,
+        "final_region": 0.4667
+      },
+      "avg_experiments_used": 4.93,
+      "valid_submissions": 15
+    }
+  }
+}

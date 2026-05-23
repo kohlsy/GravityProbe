@@ -1,0 +1,74 @@
+{
+  "model": "claude-sonnet-4-6",
+  "suite": "suite_v4.json",
+  "conditions": {
+    "zero_rules": {
+      "n": 15,
+      "avg_field_accuracy": 0.4033,
+      "per_difficulty": {
+        "easy": 0.43,
+        "medium": 0.39,
+        "hard": 0.39
+      },
+      "per_field": {
+        "landing_bin": 0.44,
+        "first_collision": 0.24,
+        "target_hit": 0.76,
+        "final_region": 0.1733
+      },
+      "avg_experiments_used": 0.0,
+      "valid_submissions": 15
+    },
+    "no_experiments": {
+      "n": 15,
+      "avg_field_accuracy": 0.39,
+      "per_difficulty": {
+        "easy": 0.34,
+        "medium": 0.39,
+        "hard": 0.44
+      },
+      "per_field": {
+        "landing_bin": 0.1867,
+        "first_collision": 0.3733,
+        "target_hit": 0.7333,
+        "final_region": 0.2667
+      },
+      "avg_experiments_used": 0.0,
+      "valid_submissions": 15
+    },
+    "random_experiments": {
+      "n": 15,
+      "avg_field_accuracy": 0.6267,
+      "per_difficulty": {
+        "easy": 0.67,
+        "medium": 0.6,
+        "hard": 0.61
+      },
+      "per_field": {
+        "landing_bin": 0.5733,
+        "first_collision": 0.5333,
+        "target_hit": 0.76,
+        "final_region": 0.64
+      },
+      "avg_experiments_used": 5.0,
+      "valid_submissions": 15
+    },
+    "active_experiments": {
+      "n": 15,
+      "avg_field_accuracy": 0.74,
+      "per_difficulty": {
+        "easy": 0.81,
+        "medium": 0.72,
+        "hard": 0.69
+      },
+      "per_field": {
+        "landing_bin": 0.6533,
+        "first_collision": 0.8,
+        "target_hit": 0.8133,
+        "final_region": 0.6933
+      },
+      "avg_experiments_used": 5.0,
+      "valid_submissions": 15
+    }
+  }
+}

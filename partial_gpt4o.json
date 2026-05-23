@@ -1,0 +1,110 @@
+[
+  {
+    "task_id": "task_3002_easy",
+    "difficulty": "easy",
+    "correct": 11,
+    "total": 25,
+    "pass": false,
+    "task_score": 0.44,
+    "failure_labels": [],
+    "zero_rules_correct": 0,
+    "elapsed_s": 34.1,
+    "experiments_used": 5
+  },
+  {
+    "task_id": "task_3013_easy",
+    "difficulty": "easy",
+    "correct": 0,
+    "total": 25,
+    "pass": false,
+    "task_score": 0.0,
+    "failure_labels": [],
+    "zero_rules_correct": 0,
+    "elapsed_s": 8.9,
+    "experiments_used": 0
+  },
+  {
+    "task_id": "task_3026_easy",
+    "difficulty": "easy",
+    "correct": 18,
+    "total": 25,
+    "pass": false,
+    "task_score": 0.72,
+    "failure_labels": [],
+    "zero_rules_correct": 0,
+    "elapsed_s": 20.76,
+    "experiments_used": 5
+  },
+  {
+    "task_id": "task_3027_easy",
+    "difficulty": "easy",
+    "correct": 0,
+    "total": 25,
+    "pass": false,
+    "task_score": 0.0,
+    "failure_labels": [],
+    "zero_rules_correct": 0,
+    "elapsed_s": 39.39,
+    "experiments_used": 4
+  },
+  {
+    "task_id": "task_3030_easy",
+    "difficulty": "easy",
+    "correct": 13,
+    "total": 25,
+    "pass": false,
+    "task_score": 0.52,
+    "failure_labels": [],
+    "zero_rules_correct": 0,
+    "elapsed_s": 20.35,
+    "experiments_used": 5
+  },
+  {
+    "task_id": "task_3000_medium",
+    "difficulty": "medium",
+    "correct": 14,
+    "total": 25,
+    "pass": false,
+    "task_score": 0.56,
+    "failure_labels": [],
+    "zero_rules_correct": 0,
+    "elapsed_s": 26.51,
+    "experiments_used": 5
+  },
+  {
+    "task_id": "task_3002_medium",
+    "difficulty": "medium",
+    "correct": 16,
+    "total": 25,
+    "pass": false,
+    "task_score": 0.64,
+    "failure_labels": [],
+    "zero_rules_correct": 0,
+    "elapsed_s": 18.13,
+    "experiments_used": 5
+  },
+  {
+    "task_id": "task_3007_medium",
+    "difficulty": "medium",
+    "correct": 15,
+    "total": 25,
+    "pass": false,
+    "task_score": 0.6,
+    "failure_labels": [],
+    "zero_rules_correct": 0,
+    "elapsed_s": 19.66,
+    "experiments_used": 5
+  },
+  {
+    "task_id": "task_3012_medium",
+    "difficulty": "medium",
+    "correct": 13,
+    "total": 25,
+    "pass": false,
+    "task_score": 0.52,
+    "failure_labels": [],
+    "zero_rules_correct": 0,
+    "elapsed_s": 34.89,
+    "experiments_used": 5
+  }
+]
